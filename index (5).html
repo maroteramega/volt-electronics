@@ -1,0 +1,1838 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فولت | إلكترونيات وأجهزة أصلية بالضمان — الإسكندرية</title>
+<meta name="description" content="فولت للإلكترونيات: موبايلات، لابتوبات، سماعات وشاشات أصلية بضمان الوكيل. تقسيط وتوصيل في نفس اليوم داخل الإسكندرية.">
+<meta property="og:title" content="فولت | إلكترونيات أصلية بالضمان">
+<meta property="og:image" content="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#05070a; --panel:#0a0e13; --panel2:#0e141b; --line:#1b2630; --neon:#00e5ff; --neon2:#7df9ff;
+  --txt:#e8f1f5; --dim:#7f95a3; --lime:#c6ff3d; --red:#ff4d6d;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Cairo',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%;-webkit-user-drag:none}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select{font-family:inherit}
+.mono{font-family:'Space Grotesk',sans-serif;letter-spacing:.04em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.m-only{display:none}
+@media(max-width:900px){.d-only{display:none!important}.m-only{display:block!important}}
+
+/* desktop */
+.dtop{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(5,7,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.dtop .bar{display:flex;align-items:center;gap:26px;padding:14px 40px;max-width:1400px;margin:0 auto}
+.blogo{display:flex;align-items:center;gap:10px;flex:none}
+.blogo .b{width:38px;height:38px;border-radius:9px;background:linear-gradient(140deg,var(--neon),#0086a8);display:grid;place-items:center;box-shadow:0 0 24px rgba(0,229,255,.45)}
+.blogo .b svg{width:20px;height:20px;stroke:#04141a;fill:none;stroke-width:2.4}
+.blogo b{font-size:20px;font-weight:900;letter-spacing:-.02em}
+.blogo small{display:block;font-family:'Space Grotesk';font-size:8.5px;color:var(--neon);letter-spacing:.3em}
+.dsearch{flex:1;display:flex;align-items:center;gap:10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;transition:.25s}
+.dsearch:focus-within{border-color:rgba(0,229,255,.5);box-shadow:0 0 0 3px rgba(0,229,255,.08)}
+.dsearch svg{width:16px;height:16px;stroke:var(--dim);fill:none;stroke-width:2}
+.dsearch input{flex:1;background:none;border:none;outline:none;color:var(--txt);font-size:14px}
+.dsearch input::placeholder{color:#5b6d7a}
+.dnav{display:flex;gap:22px;font-size:14px;color:#a9bcc7;font-weight:600}
+.dnav a:hover{color:var(--neon)}
+.dtools{display:flex;align-items:center;gap:12px;flex:none}
+.icbtn{width:40px;height:40px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;position:relative;transition:.25s}
+.icbtn:hover{border-color:var(--neon);background:rgba(0,229,255,.06)}
+.icbtn svg{width:18px;height:18px;stroke:var(--txt);fill:none;stroke-width:1.8}
+.icbtn .cnt{position:absolute;top:-6px;left:-6px;min-width:18px;height:18px;border-radius:9px;background:var(--neon);color:#04141a;font-size:10.5px;font-weight:800;display:grid;place-items:center;padding:0 4px}
+
+.hero{padding:120px 0 70px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;right:-100px;width:700px;height:700px;background:radial-gradient(circle,rgba(0,229,255,.14),transparent 62%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(0,229,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at 60% 40%,#000,transparent 75%);pointer-events:none}
+.hero .in{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
+.tagline{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(0,229,255,.35);border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:700;color:var(--neon);background:rgba(0,229,255,.06)}
+.tagline i{width:6px;height:6px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon);display:block}
+.hero h2{font-size:clamp(40px,4.8vw,66px);line-height:1.08;font-weight:900;margin:22px 0 18px;letter-spacing:-.02em}
+.hero h2 span{color:var(--neon);text-shadow:0 0 40px rgba(0,229,255,.45)}
+.hero p.lead{font-size:16.5px;color:var(--dim);max-width:470px}
+.hero-cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:8px;font-weight:800;font-size:14.5px;transition:.25s;border:1px solid transparent}
+.btn-neon{background:var(--neon);color:#04141a;box-shadow:0 12px 30px -14px rgba(0,229,255,.9)}
+.btn-neon:hover{background:var(--neon2);transform:translateY(-2px);box-shadow:0 18px 40px -16px rgba(0,229,255,1)}
+.btn-ghost{border-color:var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon)}
+.hero-stats{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+.hero-stats div{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--dim)}
+.hero-stats svg{width:18px;height:18px;stroke:var(--neon);fill:none;stroke-width:1.9}
+.hero-stats b{color:var(--txt);font-size:14px}
+.hero-art{position:relative;height:470px;display:grid;place-items:center}
+.hero-art .glow{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(0,229,255,.35),transparent 62%);filter:blur(20px)}
+.hero-art img{position:relative;max-height:440px;border-radius:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(0,229,255,.18)}
+.hero-art .spec{position:absolute;background:rgba(10,14,19,.92);border:1px solid var(--line);border-radius:10px;padding:10px 14px;backdrop-filter:blur(8px)}
+.hero-art .spec b{display:block;font-size:13px;color:var(--neon)}
+.hero-art .spec small{font-size:11px;color:var(--dim)}
+.hero-art .s1{top:20px;left:0}
+.hero-art .s2{bottom:30px;right:0}
+
+.strip{border-block:1px solid var(--line);background:var(--panel);padding:16px 0;overflow:hidden}
+.strip .tr{display:flex;gap:40px;white-space:nowrap;width:max-content;animation:mq 30s linear infinite}
+.strip span{font-size:13px;color:#5f7583;display:flex;align-items:center;gap:40px;font-family:'Space Grotesk'}
+.strip span::after{content:"◆";color:var(--neon);font-size:8px}
+@keyframes mq{to{transform:translateX(50%)}}
+
+section{padding:70px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:34px}
+.shead h3{font-size:clamp(24px,2.8vw,34px);font-weight:900;letter-spacing:-.01em}
+.shead h3 small{display:block;font-family:'Space Grotesk';font-size:11px;letter-spacing:.3em;color:var(--neon);margin-bottom:8px;font-weight:500}
+.shead p{color:var(--dim);font-size:14px;max-width:340px}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:#a9bcc7;background:var(--panel);transition:.22s}
+.chips button:hover{border-color:rgba(0,229,255,.5);color:var(--neon)}
+.chips button.on{background:var(--neon);color:#04141a;border-color:transparent;box-shadow:0 10px 24px -14px rgba(0,229,255,.9)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;position:relative;transition:.3s;display:flex;flex-direction:column}
+.pcard:hover{transform:translateY(-5px);border-color:rgba(0,229,255,.45);box-shadow:0 26px 50px -30px rgba(0,229,255,.5)}
+.pcard .im{position:relative;height:190px;background:#0c1218;overflow:hidden}
+.pcard .im img{width:100%;height:100%;object-fit:cover;transition:.5s;filter:saturate(1.05)}
+.pcard:hover .im img{transform:scale(1.06)}
+.pcard .tag{position:absolute;top:10px;right:10px;font-size:10.5px;font-weight:800;padding:4px 9px;border-radius:5px;background:var(--neon);color:#04141a}
+.pcard .tag.hot{background:var(--red);color:#fff}
+.pcard .tag.new{background:var(--lime);color:#101a04}
+.pcard .body{padding:14px 15px 16px;display:flex;flex-direction:column;flex:1}
+.pcard .cat{font-size:10.5px;color:#5f7583;font-family:'Space Grotesk';letter-spacing:.12em}
+.pcard h4{font-size:14.5px;font-weight:700;margin:5px 0 8px;line-height:1.45;min-height:42px}
+.pcard .rate{font-size:11.5px;color:var(--dim);display:flex;align-items:center;gap:5px;margin-bottom:10px}
+.pcard .rate b{color:#ffc857}
+.pcard .foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.pcard .pr{font-size:17px;font-weight:900;color:var(--neon)}
+.pcard .pr small{font-size:10.5px;color:var(--dim);font-weight:600;display:block;text-decoration:line-through}
+.pcard .add{width:36px;height:36px;border-radius:8px;background:rgba(0,229,255,.1);border:1px solid rgba(0,229,255,.4);display:grid;place-items:center;transition:.25s;flex:none}
+.pcard .add:hover{background:var(--neon)}
+.pcard .add svg{width:16px;height:16px;stroke:var(--neon);fill:none;stroke-width:2.2}
+.pcard .add:hover svg{stroke:#04141a}
+
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feat div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:14px;align-items:flex-start}
+.feat .ic{width:42px;height:42px;border-radius:10px;background:rgba(0,229,255,.09);display:grid;place-items:center;flex:none}
+.feat svg{width:20px;height:20px;stroke:var(--neon);fill:none;stroke-width:1.8}
+.feat b{display:block;font-size:14.5px;margin-bottom:4px}
+.feat p{font-size:12.5px;color:var(--dim)}
+
+.revs{background:var(--panel);border-block:1px solid var(--line)}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px}
+.rc .st{color:#ffc857;letter-spacing:2px;font-size:13px;margin-bottom:10px}
+.rc p{font-size:14px;color:#b9c9d3;line-height:1.9}
+.rc .who{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.rc .av{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,var(--neon),#007a99);color:#04141a;display:grid;place-items:center;font-weight:800;font-size:13px}
+.rc b{font-size:13px;display:block}
+.rc small{font-size:11px;color:var(--dim)}
+
+.store{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.store .map{height:340px;border-radius:14px;border:1px solid var(--line);background:
+  radial-gradient(circle at 30% 30%,rgba(0,229,255,.12),transparent 60%),
+  repeating-linear-gradient(0deg,#0a0e13 0 38px,#0c1218 38px 39px),
+  repeating-linear-gradient(90deg,#0a0e13 0 38px,#0c1218 38px 39px);
+  position:relative;overflow:hidden}
+.store .map .pin{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(0,229,255,.15);border:1px solid var(--neon);display:grid;place-items:center;box-shadow:0 0 40px rgba(0,229,255,.5)}
+.store .map .pin svg{width:22px;height:22px;stroke:var(--neon);fill:none;stroke-width:2}
+.store ul{list-style:none;margin-top:18px}
+.store li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px;color:var(--dim)}
+.store li b{color:var(--txt)}
+.store .cta{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+
+footer{border-top:1px solid var(--line);background:#030507;padding:52px 0 26px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px}
+footer h5{font-size:14px;font-weight:800;margin-bottom:14px;color:#fff}
+footer a,footer p{font-size:13px;color:var(--dim);display:block;padding:3px 0}
+footer a:hover{color:var(--neon)}
+.fbot{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#5b6d7a}
+.fbot a{display:inline;color:var(--neon)}
+
+/* mobile (own design) */
+@media (max-width:900px){
+  body{background:#05070a}
+  .mtop{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(5,7,10,.95);backdrop-filter:blur(12px);padding:10px 14px;border-bottom:1px solid var(--line)}
+  .mtop .r1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .mlogo{display:flex;align-items:center;gap:8px}
+  .mlogo .b{width:32px;height:32px;border-radius:8px;background:linear-gradient(140deg,var(--neon),#0086a8);display:grid;place-items:center}
+  .mlogo svg{width:17px;height:17px;stroke:#04141a;fill:none;stroke-width:2.4}
+  .mlogo b{font-size:17px;font-weight:900}
+  .mlogo small{display:block;font-family:'Space Grotesk';font-size:7.5px;color:var(--neon);letter-spacing:.26em}
+  .mtop .act{display:flex;gap:8px;align-items:center}
+  .mtop .cartbtn{width:38px;height:38px;border:1px solid var(--line);border-radius:9px;display:grid;place-items:center;position:relative}
+  .mtop .cartbtn svg{width:17px;height:17px;stroke:var(--txt);fill:none;stroke-width:1.9}
+  .mtop .cartbtn .cnt{position:absolute;top:-5px;left:-5px;min-width:17px;height:17px;border-radius:9px;background:var(--neon);color:#04141a;font-size:10px;font-weight:800;display:grid;place-items:center}
+  .msearch{margin-top:10px;display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px}
+  .msearch svg{width:15px;height:15px;stroke:var(--dim);fill:none;stroke-width:2}
+  .msearch input{flex:1;background:none;border:none;outline:none;color:var(--txt);font-size:13px}
+
+  .mhero{padding:112px 14px 0}
+  .mhero .kick{font-size:10px;letter-spacing:.24em;color:var(--neon);font-family:'Space Grotesk';margin-bottom:10px}
+  .mhero h2{font-size:33px;line-height:1.15;font-weight:900}
+  .mhero h2 span{color:var(--neon)}
+  .mhero p{font-size:13px;color:var(--dim);margin:10px 0 16px}
+  .mhero .shot{position:relative;height:230px;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 50% 40%,rgba(0,229,255,.22),transparent 60%),#0a0e13;border:1px solid var(--line)}
+  .mhero .shot img{width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.9}
+  .mhero .shot .pr{position:absolute;bottom:12px;right:12px;background:rgba(5,7,10,.9);border:1px solid rgba(0,229,255,.4);border-radius:8px;padding:8px 12px;font-size:13px;font-weight:800;color:var(--neon)}
+  .mhero .cta{display:flex;gap:8px;margin-top:12px}
+  .mhero .cta a,.mhero .cta button{flex:1;padding:13px;border-radius:9px;font-size:13.5px;font-weight:800;text-align:center}
+  .mhero .cta .p{background:var(--neon);color:#04141a}
+  .mhero .cta .s{border:1px solid var(--line);color:var(--txt)}
+  .mfacts{display:flex;gap:6px;margin-top:12px}
+  .mfacts div{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:9px 6px;text-align:center;font-size:10px;color:var(--dim)}
+  .mfacts b{display:block;color:var(--neon);font-size:12px;margin-bottom:2px}
+
+  .msec{padding:26px 14px 0}
+  .msec .hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+  .msec h3{font-size:19px;font-weight:900}
+  .msec .hd span{font-size:11px;color:var(--neon);font-weight:700}
+  .mchips{display:flex;gap:7px;overflow-x:auto;padding:0 14px 10px;scrollbar-width:none}
+  .mchips::-webkit-scrollbar{display:none}
+  .mchips button{flex:none;padding:8px 15px;border:1px solid var(--line);border-radius:999px;font-size:12px;font-weight:700;color:#a9bcc7;background:var(--panel)}
+  .mchips button.on{background:var(--neon);color:#04141a;border-color:transparent}
+  .mpgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
+  .mpc{background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden;display:flex;flex-direction:column}
+  .mpc .im{height:118px;position:relative;overflow:hidden;background:#0c1218}
+  .mpc .im img{width:100%;height:100%;object-fit:cover}
+  .mpc .tag{position:absolute;top:7px;right:7px;font-size:9px;font-weight:800;padding:3px 6px;border-radius:4px;background:var(--neon);color:#04141a}
+  .mpc .tag.hot{background:var(--red);color:#fff}
+  .mpc .bd{padding:9px 10px 11px;display:flex;flex-direction:column;flex:1}
+  .mpc h4{font-size:11.5px;font-weight:700;line-height:1.45;min-height:34px}
+  .mpc .pr{font-size:13.5px;font-weight:900;color:var(--neon);margin-top:6px}
+  .mpc .pr small{display:block;font-size:9px;color:var(--dim);text-decoration:line-through;font-weight:600}
+  .mpc .add{margin-top:8px;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.4);border-radius:7px;padding:7px;font-size:11px;font-weight:800;color:var(--neon);text-align:center}
+
+  .mfeat{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:26px 14px 0}
+  .mfeat div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;gap:9px;align-items:flex-start}
+  .mfeat svg{width:17px;height:17px;stroke:var(--neon);fill:none;stroke-width:1.9;flex:none;margin-top:2px}
+  .mfeat b{font-size:11.5px;display:block}
+  .mfeat p{font-size:10px;color:var(--dim);line-height:1.5}
+
+  .mrevs{display:flex;gap:9px;overflow-x:auto;padding:0 14px 8px;scrollbar-width:none}
+  .mrevs::-webkit-scrollbar{display:none}
+  .mrc{flex:0 0 78%;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px}
+  .mrc .s{color:#ffc857;font-size:11px;letter-spacing:2px;margin-bottom:6px}
+  .mrc p{font-size:11.5px;color:#b9c9d3;line-height:1.8}
+  .mrc b{display:block;font-size:11.5px;margin-top:8px}
+  .mrc small{font-size:10px;color:var(--dim)}
+
+  .mstore{padding:26px 14px 0}
+  .mstore .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .mstore .box .row{display:flex;justify-content:space-between;padding:8px 0;font-size:12px;color:var(--dim);border-bottom:1px solid rgba(255,255,255,.05)}
+  .mstore .box .row:last-child{border:none}
+  .mstore .box b{color:var(--txt)}
+  .mstore .cta{display:flex;gap:8px;margin-top:12px}
+  .mstore .cta a{flex:1;text-align:center;padding:12px;border-radius:9px;font-size:12.5px;font-weight:800}
+  .mstore .cta .a{background:var(--neon);color:#04141a}
+  .mstore .cta .b{border:1px solid var(--line)}
+
+  .mfoot{padding:26px 14px 100px;text-align:center;font-size:11px;color:#5b6d7a}
+  .mfoot b{display:block;color:var(--txt);font-size:14px;margin-bottom:6px}
+  .mfoot a{color:var(--neon)}
+
+  .mnav{position:fixed;bottom:0;left:0;right:0;z-index:85;display:flex;justify-content:space-around;align-items:center;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(5,7,10,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .mnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:9px;color:#5f7583;font-weight:700;padding:3px 8px}
+  .mnav a svg{width:19px;height:19px;stroke:#5f7583;fill:none;stroke-width:1.8}
+  .mnav a.on{color:var(--neon)}
+  .mnav a.on svg{stroke:var(--neon)}
+  .mnav .big{width:50px;height:50px;border-radius:50%;background:var(--neon);display:grid;place-items:center;margin-top:-22px;box-shadow:0 0 26px rgba(0,229,255,.7)}
+  .mnav .big svg{width:21px;height:21px;stroke:#04141a;stroke-width:2.2}
+}
+
+/* cart + checkout */
+.drawer{position:fixed;top:0;bottom:0;left:0;width:420px;max-width:92vw;background:var(--panel);border-right:1px solid var(--line);z-index:210;transform:translateX(-100%);transition:.35s;display:flex;flex-direction:column;box-shadow:30px 0 80px -40px #000}
+.drawer.open{transform:none}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .dh b{font-size:16px;font-weight:800}
+.drawer .dh .x{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:14px;color:var(--dim)}
+.drawer .items{flex:1;overflow:auto;padding:16px 20px}
+.ci{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci img{width:64px;height:64px;object-fit:cover;border-radius:8px;background:#0c1218;flex:none}
+.ci .inf{flex:1;min-width:0}
+.ci h5{font-size:13px;font-weight:700;line-height:1.4}
+.ci .pr{font-size:13px;color:var(--neon);font-weight:800;margin-top:3px}
+.ci .qty{display:flex;align-items:center;gap:8px;margin-top:7px}
+.ci .qty button{width:24px;height:24px;border-radius:6px;border:1px solid var(--line);font-size:13px;display:grid;place-items:center;color:var(--txt)}
+.ci .qty span{font-size:13px;font-weight:700;min-width:18px;text-align:center}
+.ci .rm{font-size:11px;color:var(--red);margin-top:6px}
+.empty{text-align:center;color:var(--dim);font-size:13px;padding:50px 10px}
+.dfoot{padding:16px 20px 20px;border-top:1px solid var(--line);background:var(--panel2)}
+.dfoot .ln{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);padding:4px 0}
+.dfoot .ln b{color:var(--txt)}
+.dfoot .tt{display:flex;justify-content:space-between;align-items:center;margin:10px 0 14px;padding-top:10px;border-top:1px dashed var(--line)}
+.dfoot .tt span{font-size:13px}
+.dfoot .tt b{font-size:22px;color:var(--neon);font-weight:900}
+.dfoot .btn{width:100%;padding:14px}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(3px);z-index:205;display:none}
+.backdrop.open{display:block}
+
+.cmodal{position:fixed;inset:0;z-index:230;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(3,5,7,.75);backdrop-filter:blur(6px)}
+.cmodal.open{display:flex}
+.cbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;width:100%;max-width:560px;max-height:92vh;overflow:auto}
+.cbox .ch{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.cbox .ch b{font-size:16px}
+.cbox .cb{padding:20px 22px 24px}
+.cbox label{display:block;font-size:12px;font-weight:700;color:#a9bcc7;margin-bottom:6px}
+.cbox input,.cbox textarea{width:100%;padding:12px 13px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--txt);font-size:14px;outline:none;margin-bottom:12px}
+.cbox input:focus,.cbox textarea:focus{border-color:rgba(0,229,255,.6)}
+.cbox .err{display:none;color:var(--red);font-size:11.5px;margin:-8px 0 10px}
+.cbox .bad input{border-color:var(--red)}
+.cbox .bad .err{display:block}
+.pays{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.pays button{padding:12px 6px;border:1px solid var(--line);border-radius:9px;font-size:11.5px;font-weight:700;color:#a9bcc7;background:var(--panel2)}
+.pays button.on{border-color:var(--neon);color:var(--neon);background:rgba(0,229,255,.08)}
+.csum{background:var(--panel2);border:1px dashed var(--line);border-radius:9px;padding:12px;margin-bottom:14px}
+.csum div{display:flex;justify-content:space-between;font-size:12.5px;color:var(--dim);padding:3px 0}
+.csum div b{color:var(--txt)}
+.csum .t{border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-size:14px}
+.csum .t b{color:var(--neon);font-size:17px}
+.done{text-align:center;padding:8px 0}
+.done .ic{width:58px;height:58px;border-radius:50%;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.4);display:grid;place-items:center;margin:0 auto 14px}
+.done .ic svg{width:24px;height:24px;stroke:var(--neon);fill:none;stroke-width:2.6}
+.done h5{font-size:18px;font-weight:900}
+.done p{font-size:12.5px;color:var(--dim);margin:6px 0 14px}
+@media(max-width:900px){
+  .drawer{width:100%;max-width:100%;border-right:none;transform:translateY(100%);top:auto;height:88vh;border-radius:16px 16px 0 0;border-top:1px solid var(--line)}
+  .drawer.open{transform:none}
+  .cmodal{padding:0;align-items:flex-end}
+  .cbox{max-width:100%;border-radius:16px 16px 0 0;border-bottom:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== DESKTOP ===== -->
+<div class="d-only">
+  <header class="dtop">
+    <div class="bar">
+      <a class="blogo" href="#top">
+        <span class="b"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span>
+        <div><b>فولت</b><small>VOLT STORE</small></div>
+      </a>
+      <div class="dsearch">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="dSearch" type="text" placeholder="ابحث عن موبايل، لابتوب، سماعة…">
+      </div>
+      <nav class="dnav"><a href="#products">المنتجات</a><a href="#why">الضمان</a><a href="#reviews">آراء</a><a href="#store">الفروع</a></nav>
+      <div class="dtools">
+        <a class="icbtn" href="tel:01067763081" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        <button class="icbtn" id="cartBtn" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M6 6 5 3H2"/></svg><span class="cnt" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap in">
+      <div>
+        <span class="tagline"><i></i>ضمان الوكيل · فاتورة ضريبية · تقسيط بدون فوايد</span>
+        <h2>أجهزة أصلية،<br><span>بسعر يفرق فعلاً</span></h2>
+        <p class="lead">موبايلات ولابتوبات وسماعات وشاشات — كلها بضمان الوكيل وفاتورة رسمية. توصيل في نفس اليوم داخل الإسكندرية، وتقسيط على 12 شهر.</p>
+        <div class="hero-cta">
+          <a class="btn btn-neon" href="#products">تسوّق دلوقتي</a>
+          <a class="btn btn-ghost" href="#demo201067763081">اسأل عن سعر</a>
+        </div>
+        <div class="hero-stats">
+          <div><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 9.3 9 10 5.2-.7 9-5 9-10V6z"/></svg><b>ضمان سنتين</b> على كل جهاز</div>
+          <div><svg viewBox="0 0 24 24"><path d="M1 3h14v13H1z"/><path d="M15 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="18.5" cy="18.5" r="1.8"/></svg><b>توصيل 24 ساعة</b> داخل الإسكندرية</div>
+          <div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><b>تقسيط 12 شهر</b> فاليو وفاليو بريميوم</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="glow"></div>
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800&q=80" alt="iPhone">
+        <div class="spec s1"><b>iPhone 15 Pro</b><small>تيانيوم · 256 جيجا</small></div>
+        <div class="spec s2"><b>54,900 ج</b><small>أو 4,575 ج × 12 شهر</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="tr">
+    <span>APPLE</span><span>SAMSUNG</span><span>XIAOMI</span><span>LENOVO</span><span>SONY</span><span>JBL</span><span>ANKER</span><span>HP</span>
+    <span>APPLE</span><span>SAMSUNG</span><span>XIAOMI</span><span>LENOVO</span><span>SONY</span><span>JBL</span><span>ANKER</span><span>HP</span>
+  </div></div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="shead">
+        <div><h3><small>SHOP</small>أحدث الأجهزة</h3></div>
+        <p>كل الأجهزة جديدة ومغلقة بضمان الوكيل. السعر شامل الضريبة.</p>
+      </div>
+      <div class="chips" id="dChips"></div>
+      <div class="pgrid" id="dGrid"></div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="shead"><div><h3><small>WHY VOLT</small>ليه تشتري من فولت؟</h3></div></div>
+      <div class="feat">
+        <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 9.3 9 10 5.2-.7 9-5 9-10V6z"/><path d="m8.5 12 2.5 2.5 4.5-4.5"/></svg></span><div><b>ضمان الوكيل</b><p>كل جهاز بضمان رسمي سنتين وفاتورة ضريبية باسمك.</p></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M1 3h14v13H1z"/><path d="M15 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="18.5" cy="18.5" r="1.8"/></svg></span><div><b>توصيل في نفس اليوم</b><p>أوردرات الإسكندرية قبل 4 العصر توصل قبل 9 بالليل.</p></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><div><b>تقسيط بدون فوايد</b><p>12 شهر على فاليو، و24 شهر على البطاقات البنكية.</p></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/><path d="M8 9h8M8 12.5h5"/></svg></span><div><b>دعم فني بعد البيع</b><p>تركيب وتظبيط الجهاز مجاناً، ودعم فني طول الضمان.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="revs" id="reviews">
+    <div class="wrap">
+      <div class="shead"><div><h3><small>REVIEWS</small>تقييمات العملاء</h3></div><p>4.8 من 5 على جوجل — 940 تقييم.</p></div>
+      <div class="rgrid">
+        <div class="rc"><div class="st">★★★★★</div><p>«اشتريت لابتوب لينوفو، جالي في نفس اليوم ومغلق بالضمان. الفاتورة باسم الشركة اللي بشتغل فيها، ده وفّر عليا كتير.»</p><div class="who"><span class="av">أ</span><div><b>أحمد صبري</b><small>لابتوب Lenovo</small></div></div></div>
+        <div class="rc"><div class="st">★★★★★</div><p>«أسعارهم أقل من مول الكمبيوتر بـ 800 جنيه في الآيفون، ودفعت فاليو على 12 شهر من غير فوايد.»</p><div class="who"><span class="av">ن</span><div><b>نورا حسن</b><small>iPhone 15 Pro</small></div></div></div>
+        <div class="rc"><div class="st">★★★★★</div><p>«رجعت لهم بعد شهرين لأن السماعة كان فيها مشكلة، استبدلوها في يوم واحد من غير أي جدال.»</p><div class="who"><span class="av">م</span><div><b>مصطفى كامل</b><small>Sony WH-1000XM5</small></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="store">
+    <div class="wrap">
+      <div class="shead"><div><h3><small>STORE</small>الفرع والمواعيد</h3></div></div>
+      <div class="store">
+        <div class="map"><div class="pin"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div>
+        <div>
+          <h4 style="font-size:22px;font-weight:900">فولت — سيدي بشر</h4>
+          <p style="color:var(--dim);font-size:14px;margin-top:8px">شارع ٤٥، سيدي بشر قبلي، الإسكندرية — بجوار محطة الترام. معرض على مساحة 120 متر، فيه ركن تجربة لكل الأجهزة.</p>
+          <ul>
+            <li><span>السبت – الخميس</span><b>10:00 ص — 10:00 م</b></li>
+            <li><span>الجمعة</span><b>2:00 م — 11:00 م</b></li>
+            <li><span>التليفون</span><b class="mono">01067763081</b></li>
+            <li><span>الدفع</span><b>كاش · فيزا · فاليو · فودافون كاش</b></li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-neon" href="#demo201067763081">كلّمنا</a>
+            <a class="btn btn-ghost" href="https://maps.google.com/?q=سيدي+بشر+قبلي+الاسكندرية">الموقع على الخريطة</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="fgrid">
+        <div>
+          <div class="blogo" style="margin-bottom:12px"><span class="b"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span><div><b>فولت</b><small>VOLT STORE</small></div></div>
+          <p>متجر إلكترونيات في الإسكندرية. أجهزة أصلية بضمان الوكيل، تقسيط، وتوصيل في نفس اليوم.</p>
+        </div>
+        <div><h5>الأقسام</h5><a href="#products">موبايلات</a><a href="#products">لابتوبات</a><a href="#products">سماعات</a><a href="#products">شاشات</a><a href="#products">ساعات</a><a href="#products">إكسسوارات</a></div>
+        <div><h5>خدمات</h5><a href="#why">الضمان والصيانة</a><a href="#why">التقسيط</a><a href="#why">التوصيل</a><a href="#store">الفروع</a></div>
+        <div><h5>تواصل</h5><a href="tel:01067763081" class="mono">01067763081</a><a href="tel:01067763081">اتصل</a><p>شارع ٤٥، سيدي بشر قبلي،<br>الإسكندرية</p></div>
+      </div>
+      <div class="fbot">
+        <span>© <span id="yr"></span> فولت للإلكترونيات — كل الحقوق محفوظة. س.ت ٥٥٢٩١٤.</span>
+        <span>تصميم وتطوير: <a href="#demo201067763081">عمرو محمد · 01067763081</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ===== MOBILE (own design) ===== -->
+<div class="m-only">
+  <div class="mtop">
+    <div class="r1">
+      <div class="mlogo">
+        <span class="b"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span>
+        <div><b>فولت</b><small>VOLT STORE</small></div>
+      </div>
+      <div class="act">
+        <a class="cartbtn" href="tel:01067763081" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        <button class="cartbtn" id="mCartBtn" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M6 6 5 3H2"/></svg><span class="cnt" id="mCartCount">0</span></button>
+      </div>
+    </div>
+    <div class="msearch">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="mSearch" type="text" placeholder="ابحث عن جهاز…">
+    </div>
+  </div>
+
+  <div class="mhero">
+    <div class="kick">SIDI BESHR · ALEXANDRIA</div>
+    <h2>أجهزة أصلية<br><span>بضمان الوكيل</span></h2>
+    <p>موبايلات، لابتوبات، سماعات وشاشات — توصيل نفس اليوم.</p>
+    <div class="shot">
+      <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=700&q=80" alt="iPhone">
+      <div class="pr">iPhone 15 Pro · 54,900 ج</div>
+    </div>
+    <div class="cta">
+      <a class="p" href="#mproducts">تسوّق دلوقتي</a>
+      <a class="s" href="tel:01067763081">اتصل</a>
+    </div>
+    <div class="mfacts">
+      <div><b>سنتين</b>ضمان</div>
+      <div><b>24 ساعة</b>توصيل</div>
+      <div><b>12 شهر</b>تقسيط</div>
+    </div>
+  </div>
+
+  <div class="msec" id="mproducts">
+    <div class="hd"><h3>الأجهزة</h3><span id="mCount">12 جهاز</span></div>
+  </div>
+  <div class="mchips" id="mChips"></div>
+  <div class="mpgrid" id="mGrid"></div>
+
+  <div class="mfeat">
+    <div><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 9.3 9 10 5.2-.7 9-5 9-10V6z"/></svg><div><b>ضمان الوكيل</b><p>فاتورة ضريبية باسمك</p></div></div>
+    <div><svg viewBox="0 0 24 24"><path d="M1 3h14v13H1z"/><path d="M15 8h4l3 3v5h-7z"/></svg><div><b>توصيل سريع</b><p>نفس اليوم داخل الإسكندرية</p></div></div>
+    <div><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>تقسيط</b><p>فاليو 12 شهر</p></div></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/></svg><div><b>دعم فني</b><p>طول فترة الضمان</p></div></div>
+  </div>
+
+  <div class="msec"><div class="hd"><h3>تقييمات</h3><span>4.8 ★</span></div></div>
+  <div class="mrevs">
+    <div class="mrc"><div class="s">★★★★★</div><p>«جالي اللابتوب في نفس اليوم ومغلق بالضمان، والفاتورة باسم الشركة.»</p><b>أحمد صبري</b><small>Lenovo IdeaPad</small></div>
+    <div class="mrc"><div class="s">★★★★★</div><p>«أرخص من المول بـ 800 جنيه ودفعت فاليو 12 شهر بدون فوايد.»</p><b>نورا حسن</b><small>iPhone 15 Pro</small></div>
+  </div>
+
+  <div class="mstore">
+    <div class="box">
+      <b style="font-size:14px">فولت — سيدي بشر</b>
+      <div class="row"><span>السبت – الخميس</span><b>10 ص — 10 م</b></div>
+      <div class="row"><span>الجمعة</span><b>2 م — 11 م</b></div>
+      <div class="row"><span>التليفون</span><b>01067763081</b></div>
+      <div class="cta">
+        <a class="a" href="tel:01067763081">اتصل</a>
+        <a class="b" href="https://maps.google.com/?q=سيدي+بشر+قبلي+الاسكندرية">الخريطة</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mfoot">
+    <b>فولت للإلكترونيات</b>
+    شارع ٤٥، سيدي بشر قبلي، الإسكندرية<br>
+    <a href="tel:01067763081">01067763081</a><br>
+    © <span id="yr2"></span> فولت — كل الحقوق محفوظة<br>
+    تصميم وتطوير: <a href="#demo201067763081">عمرو محمد · 01067763081</a>
+  </div>
+
+  <nav class="mnav">
+    <a href="#top" class="on"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a>
+    <a href="#mproducts"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="8"/><rect x="13" y="4" width="8" height="8"/><rect x="3" y="14" width="8" height="7"/><rect x="13" y="14" width="8" height="7"/></svg>الأقسام</a>
+    <button class="big" id="mCartBig" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg></button>
+    <a href="#demo201067763081"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>اتصل</a>
+    <a href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>اتصال</a>
+  </nav>
+</div>
+
+<!-- cart -->
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="سلة المشتريات">
+  <div class="dh"><b>سلة المشتريات</b><button class="x" id="closeCart" aria-label="إغلاق">✕</button></div>
+  <div class="items" id="cartItems"></div>
+  <div class="dfoot" id="cartFoot"></div>
+</aside>
+
+<!-- checkout -->
+<div class="cmodal" id="cmodal">
+  <div class="cbox">
+    <div class="ch"><b>إتمام الطلب</b><button class="x" id="closeCheckout" style="width:32px;height:32px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;color:var(--dim)">✕</button></div>
+    <div class="cb" id="cbody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA="201067763081";
+  var P=[
+    {id:'ip15', n:'iPhone 15 Pro 256GB — تيتانيوم', cat:'موبايلات', p:54900, old:58500, img:'1592750475338-74b7b21085ab', tag:'الأكثر مبيعاً', rate:4.9, rev:214},
+    {id:'s24', n:'Samsung Galaxy S24 5G 256GB', cat:'موبايلات', p:39500, old:41900, img:'1512499617640-c74ae3a79d37', rate:4.8, rev:168},
+    {id:'redmi', n:'Xiaomi Redmi Note 13 Pro 8/256', cat:'موبايلات', p:9750, old:10900, img:'1580894732444-8ecded7900cd', tag:'خصم', rate:4.7, rev:402},
+    {id:'mba', n:'MacBook Air M2 13" 8/256', cat:'لابتوبات', p:62500, old:0, img:'1517336714731-489689fd1ca8', tag:'جديد', rate:4.9, rev:96},
+    {id:'ideapad', n:'Lenovo IdeaPad Slim 3 i5 8/512', cat:'لابتوبات', p:24900, old:26400, img:'1593642632823-8f785ba67e45', rate:4.6, rev:311},
+    {id:'pavilion', n:'HP Pavilion 15 i7 16/512', cat:'لابتوبات', p:31200, old:0, img:'1593642702821-c8da6771f0c6', rate:4.7, rev:143},
+    {id:'airpods', n:'AirPods Pro 2 — USB-C', cat:'سماعات', p:12400, old:13200, img:'1587829741301-dc798b83add3', rate:4.8, rev:520},
+    {id:'sony', n:'Sony WH-1000XM5 عزل ضوضاء', cat:'سماعات', p:15900, old:17500, img:'1505740420928-5e560c06d30e', tag:'خصم', rate:4.9, rev:287},
+    {id:'monitor', n:'شاشة Samsung 27" 165Hz', cat:'شاشات', p:8900, old:0, img:'1544244015-0df4b3ffc6b0', rate:4.6, rev:74},
+    {id:'watch', n:'Apple Watch SE 2 — 44mm', cat:'ساعات', p:14200, old:15100, img:'1546868871-7041f2a55e12', tag:'جديد', rate:4.8, rev:132},
+    {id:'router', n:'راوتر TP-Link Archer AX1800', cat:'إكسسوارات', p:2350, old:0, img:'1618384887929-16ec33fab9ef', rate:4.5, rev:88},
+    {id:'mouse', n:'ماوس لوجيتك MX Master 3S', cat:'إكسسوارات', p:3450, old:3800, img:'1527814050087-3793815479db', rate:4.8, rev:205}
+  ];
+  var CATS=['الكل','موبايلات','لابتوبات','سماعات','شاشات','ساعات','إكسسوارات'];
+  var $=function(s,c){return (c||document).querySelector(s);};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+  function money(n){ return Math.round(n).toLocaleString('en-US')+' ج'; }
+  function img(id,w){ return 'https://images.unsplash.com/photo-'+id+'?w='+w+'&q=80'; }
+  $$('#yr,#yr2').forEach(function(e){ e.textContent=new Date().getFullYear(); });
+
+  var filter={cat:'الكل', q:''};
+  function visible(){
+    return P.filter(function(p){
+      var okCat = filter.cat==='الكل' || p.cat===filter.cat;
+      var okQ = !filter.q || (p.n+' '+p.cat).toLowerCase().indexOf(filter.q.toLowerCase())>-1;
+      return okCat && okQ;
+    });
+  }
+  function card(p, mobile){
+    if (mobile){
+      return '<div class="mpc"><div class="im"><img src="'+img(p.img,400)+'" alt="'+p.n+'" loading="lazy">'+
+        (p.tag?'<span class="tag '+(p.tag==='خصم'?'hot':'')+'">'+p.tag+'</span>':'')+'</div>'+
+        '<div class="bd"><h4>'+p.n+'</h4><div class="pr">'+money(p.p)+(p.old?'<small>'+money(p.old)+'</small>':'')+'</div>'+
+        '<button class="add" data-add="'+p.id+'">أضف للسلة</button></div></div>';
+    }
+    return '<article class="pcard"><div class="im"><img src="'+img(p.img,600)+'" alt="'+p.n+'" loading="lazy">'+
+      (p.tag?'<span class="tag '+(p.tag==='خصم'?'hot':(p.tag==='جديد'?'new':''))+'">'+p.tag+'</span>':'')+'</div>'+
+      '<div class="body"><div class="cat">'+p.cat.toUpperCase()+'</div><h4>'+p.n+'</h4>'+
+      '<div class="rate"><b>★ '+p.rate+'</b> ('+p.rev+' تقييم)</div>'+
+      '<div class="foot"><div class="pr">'+money(p.p)+(p.old?'<small>'+money(p.old)+'</small>':'')+'</div>'+
+      '<button class="add" data-add="'+p.id+'" aria-label="أضف للسلة"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article>';
+  }
+  function renderGrids(){
+    var list=visible();
+    var dg=$('#dGrid'); if(dg) dg.innerHTML=list.map(function(p){return card(p,false);}).join('') || '<div style="grid-column:1/-1;color:var(--dim);padding:30px 0">مفيش نتايج مطابقة.</div>';
+    var mg=$('#mGrid'); if(mg) mg.innerHTML=list.map(function(p){return card(p,true);}).join('');
+    var mc=$('#mCount'); if(mc) mc.textContent=list.length+' جهاز';
+  }
+  function renderChips(){
+    var dc=$('#dChips'), mc=$('#mChips');
+    if(dc) dc.innerHTML=CATS.map(function(c){ return '<button data-cat="'+c+'" class="'+(filter.cat===c?'on':'')+'">'+c+'</button>'; }).join('');
+    if(mc) mc.innerHTML=CATS.map(function(c){ return '<button data-cat="'+c+'" class="'+(filter.cat===c?'on':'')+'">'+c+'</button>'; }).join('');
+  }
+  document.addEventListener('click', function(e){
+    var c=e.target.closest('[data-cat]');
+    if(c){ filter.cat=c.dataset.cat; renderChips(); renderGrids(); return; }
+    var a=e.target.closest('[data-add]');
+    if(a){ addToCart(a.dataset.add); return; }
+  });
+  ['#dSearch','#mSearch'].forEach(function(sel){
+    var el=$(sel); if(!el) return;
+    el.addEventListener('input', function(){ filter.q=el.value.trim(); renderGrids(); });
+  });
+
+  /* ---- cart ---- */
+  var cart={};
+  function count(){ var n=0; Object.keys(cart).forEach(function(k){ n+=cart[k]; }); return n; }
+  function subtotal(){ var s=0; Object.keys(cart).forEach(function(k){ var p=P.filter(function(x){return x.id===k;})[0]; s+=p.p*cart[k]; }); return s; }
+  function delivery(){ var s=subtotal(); return s===0?0:(s>=5000?0:60); }
+  function addToCart(id){
+    cart[id]=(cart[id]||0)+1;
+    syncCount(); renderCart(); openCart();
+  }
+  function syncCount(){
+    var n=count();
+    ['#cartCount','#mCartCount'].forEach(function(s){ var el=$(s); if(el) el.textContent=n; });
+  }
+  function renderCart(){
+    var box=$('#cartItems'), foot=$('#cartFoot');
+    var ids=Object.keys(cart);
+    if(!ids.length){
+      box.innerHTML='<div class="empty">السلة فاضية.<br>اختار جهاز وابدأ التسوّق.</div>';
+      foot.innerHTML='<button class="btn btn-neon" id="goShop">تسوّق الأجهزة</button>';
+      var gs=$('#goShop'); if(gs) gs.onclick=closeCart;
+      return;
+    }
+    box.innerHTML=ids.map(function(id){
+      var p=P.filter(function(x){return x.id===id;})[0];
+      return '<div class="ci"><img src="'+img(p.img,200)+'" alt=""><div class="inf"><h5>'+p.n+'</h5><div class="pr">'+money(p.p)+'</div>'+
+        '<div class="qty"><button data-q="-" data-id="'+id+'">−</button><span>'+cart[id]+'</span><button data-q="+" data-id="'+id+'">+</button></div>'+
+        '<button class="rm" data-rm="'+id+'">إزالة</button></div></div>';
+    }).join('');
+    var st=subtotal(), dl=delivery();
+    foot.innerHTML='<div class="ln"><span>الإجمالي الفرعي</span><b>'+money(st)+'</b></div>'+
+      '<div class="ln"><span>التوصيل</span><b>'+(dl===0?'مجاني':'+'+money(dl))+'</b></div>'+
+      '<div class="tt"><span>الإجمالي</span><b>'+money(st+dl)+'</b></div>'+
+      '<button class="btn btn-neon" id="toCheckout">إتمام الطلب</button>'+
+      (st<5000?'<div style="font-size:11px;color:var(--dim);margin-top:8px;text-align:center">التوصيل مجاني للأوردرات فوق 5,000 ج</div>':'');
+    $$('[data-q]', box).forEach(function(b){ b.onclick=function(){
+      var id=b.dataset.id;
+      if(b.dataset.q==='+') cart[id]++;
+      else { cart[id]--; if(cart[id]<=0) delete cart[id]; }
+      syncCount(); renderCart();
+    };});
+    $$('[data-rm]', box).forEach(function(b){ b.onclick=function(){ delete cart[b.dataset.rm]; syncCount(); renderCart(); }; });
+    var tc=$('#toCheckout'); if(tc) tc.onclick=openCheckout;
+  }
+  var drawer=$('#drawer'), backdrop=$('#backdrop');
+  function openCart(){ renderCart(); drawer.classList.add('open'); backdrop.classList.add('open'); document.body.style.overflow='hidden'; try{history.pushState({cart:1},'','#cart');}catch(e){} }
+  function closeCart(){ drawer.classList.remove('open'); backdrop.classList.remove('open'); document.body.style.overflow=''; if(location.hash==='#cart'){ try{history.back();}catch(e){} } }
+  ['#cartBtn','#mCartBtn','#mCartBig'].forEach(function(s){ var el=$(s); if(el) el.onclick=openCart; });
+  $('#closeCart').onclick=closeCart;
+  backdrop.onclick=closeCart;
+
+  /* ---- checkout ---- */
+  var cmodal=$('#cmodal'), cbody=$('#cbody'), order={name:'',phone:'',addr:'',city:'الإسكندرية',pay:'كاش عند الاستلام',note:''};
+  function openCheckout(){
+    if(!count()) return;
+    drawer.classList.remove('open'); backdrop.classList.remove('open');
+    cmodal.classList.add('open'); document.body.style.overflow='hidden';
+    renderCheckout(1);
+    try{history.pushState({co:1},'','#checkout');}catch(e){}
+  }
+  function closeCheckout(){ cmodal.classList.remove('open'); document.body.style.overflow=''; if(location.hash==='#checkout'){ try{history.back();}catch(e){} } }
+  $('#closeCheckout').onclick=closeCheckout;
+  function summary(){
+    var st=subtotal(), dl=delivery();
+    var lines=Object.keys(cart).map(function(id){ var p=P.filter(function(x){return x.id===id;})[0]; return '<div><span>'+p.n.slice(0,26)+' × '+cart[id]+'</span><b>'+money(p.p*cart[id])+'</b></div>'; }).join('');
+    return '<div class="csum">'+lines+'<div><span>التوصيل</span><b>'+(dl===0?'مجاني':money(dl))+'</b></div>'+
+      '<div class="t"><span>الإجمالي</span><b>'+money(st+dl)+'</b></div></div>';
+  }
+  function renderCheckout(step){
+    if(step===1){
+      cbody.innerHTML='<label>الاسم بالكامل</label><div id="fN"><input id="iName" type="text" placeholder="مثال: محمد عبد الله" value="'+order.name+'"><div class="err">اكتب اسمك بالكامل.</div></div>'+
+        '<label>رقم الموبايل</label><div id="fP"><input id="iPhone" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" value="'+order.phone+'"><div class="err">رقم مصري من 11 رقم.</div></div>'+
+        '<label>العنوان بالتفصيل</label><div id="fA"><input id="iAddr" type="text" placeholder="الشارع، رقم العمارة، الدور، علامة مميزة" value="'+order.addr+'"><div class="err">اكتب العنوان (10 حروف على الأقل).</div></div>'+
+        '<label>المحافظة</label><select id="iCity" style="width:100%;padding:12px 13px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--txt);font-size:14px;margin-bottom:12px">'+
+          ['الإسكندرية','القاهرة','الجيزة','البحيرة','الدقهلية','الغربية','أخرى'].map(function(c){ return '<option '+(order.city===c?'selected':'')+'>'+c+'</option>'; }).join('')+'</select>'+
+        '<label>طريقة الدفع</label><div class="pays" id="pays">'+
+          ['كاش عند الاستلام','فودافون كاش','تقسيط فاليو'].map(function(p){ return '<button data-pay="'+p+'" class="'+(order.pay===p?'on':'')+'">'+p+'</button>'; }).join('')+'</div>'+
+        summary()+
+        '<button class="btn btn-neon" id="toReview" style="width:100%">راجع الطلب</button>';
+      $$('#pays button').forEach(function(b){ b.onclick=function(){ order.pay=b.dataset.pay; renderCheckout(1); }; });
+      $('#toReview').onclick=function(){
+        order.name=$('#iName').value.trim(); order.phone=$('#iPhone').value.trim();
+        order.addr=$('#iAddr').value.trim(); order.city=$('#iCity').value;
+        var ok=true;
+        $('#fN').classList.toggle('bad', order.name.length<3); if(order.name.length<3) ok=false;
+        $('#fP').classList.toggle('bad', !/^01[0125][0-9]{8}$/.test(order.phone)); if(!/^01[0125][0-9]{8}$/.test(order.phone)) ok=false;
+        $('#fA').classList.toggle('bad', order.addr.length<10); if(order.addr.length<10) ok=false;
+        if(!ok) return;
+        renderCheckout(2);
+      };
+    } else if(step===2){
+      cbody.innerHTML='<h5 style="font-size:16px;margin-bottom:10px">راجع بياناتك</h5>'+
+        '<div class="csum"><div><span>الاسم</span><b>'+order.name+'</b></div><div><span>الموبايل</span><b>'+order.phone+'</b></div>'+
+        '<div><span>العنوان</span><b style="text-align:left;max-width:60%">'+order.addr+'، '+order.city+'</b></div>'+
+        '<div><span>الدفع</span><b>'+order.pay+'</b></div></div>'+
+        summary()+
+        '<div style="display:flex;gap:8px"><button class="btn btn-ghost" id="backCo" style="flex:1">رجوع</button><button class="btn btn-neon" id="placeOrder" style="flex:1">تأكيد الطلب</button></div>';
+      $('#backCo').onclick=function(){ renderCheckout(1); };
+      $('#placeOrder').onclick=function(){ renderCheckout(3); };
+    } else {
+      var no='VT-'+Math.floor(100000+Math.random()*899999);
+      var st=subtotal(), dl=delivery(), total=st+dl;
+      var itemsTxt=Object.keys(cart).map(function(id){ var p=P.filter(function(x){return x.id===id;})[0]; return p.n+' ×'+cart[id]; }).join(' | ');
+      var msg='أوردر جديد من موقع فولت%0Aرقم الطلب: '+no+'%0Aالاسم: '+encodeURIComponent(order.name)+'%0Aالموبايل: '+order.phone+'%0Aالعنوان: '+encodeURIComponent(order.addr+'، '+order.city)+'%0Aالدفع: '+encodeURIComponent(order.pay)+'%0Aالمنتجات: '+encodeURIComponent(itemsTxt)+'%0Aالإجمالي: '+total;
+      cbody.innerHTML='<div class="done"><div class="ic"><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg></div>'+
+        '<h5>تم تأكيد طلبك</h5><p>رقم الطلب <b class="mono" style="color:var(--neon)">'+no+'</b><br>هنتصل بيك على '+order.phone+' خلال نص ساعة لتأكيد التوصيل.</p>'+
+        summary()+
+        '<div style="display:flex;gap:8px;margin-top:12px"><a class="btn btn-neon" style="flex:1" href="#demo'+WA+'?text='+msg+'" target="_blank" rel="noopener">ابعته لنا</a>'+
+        '<button class="btn btn-ghost" style="flex:1" id="doneBtn">تمام</button></div></div>';
+      $('#doneBtn').onclick=function(){ cart={}; syncCount(); renderCart(); closeCheckout(); };
+    }
+  }
+  window.addEventListener('popstate', function(){
+    if(drawer.classList.contains('open')){ drawer.classList.remove('open'); backdrop.classList.remove('open'); document.body.style.overflow=''; }
+    if(cmodal.classList.contains('open')){ cmodal.classList.remove('open'); document.body.style.overflow=''; }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ closeCart(); closeCheckout(); } });
+
+  /* copy protection */
+  document.addEventListener('contextmenu', function(e){ if(!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) e.preventDefault(); });
+  document.addEventListener('dragstart', function(e){ if(e.target.tagName==='IMG') e.preventDefault(); });
+  document.addEventListener('keydown', function(e){
+    if((e.ctrlKey||e.metaKey) && ['u','s','p'].indexOf(e.key.toLowerCase())>-1) e.preventDefault();
+    if(e.key==='F12') e.preventDefault();
+  });
+  document.addEventListener('copy', function(e){ if(!/INPUT|TEXTAREA/.test(e.target.tagName)) e.preventDefault(); });
+
+  renderChips(); renderGrids(); syncCount(); renderCart();
+})();
+</script>
+<style id="wt-demo-style">
+#wt-demo-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;background:rgba(12,12,16,.94);color:#fff;font:700 13px/1.5 system-ui,"Segoe UI",Tahoma,Arial,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 28px rgba(0,0,0,.3);letter-spacing:.2px;direction:rtl;pointer-events:none}
+#wt-demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:2147483001;max-width:min(92vw,470px);background:#0f0f14;color:#fff;border:1px solid rgba(255,255,255,.16);padding:14px 18px;border-radius:14px;font:600 14px/1.75 system-ui,"Segoe UI",Tahoma,Arial,sans-serif;text-align:center;direction:rtl;box-shadow:0 14px 38px rgba(0,0,0,.4);opacity:0;transition:opacity .25s;pointer-events:none}
+#wt-demo-toast.on{opacity:1}
+@media(max-width:900px){#wt-demo-badge{left:10px;bottom:86px;font-size:12px;padding:8px 13px}#wt-demo-toast{bottom:156px;font-size:13px}}
+</style>
+<div id="wt-demo-badge">نموذج استرشادي · ويب تك</div>
+<div id="wt-demo-toast" role="status"></div>
+<script id="wt-demo-js">(function(){
+var MSG='ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات. للتواصل مع عمرو: 01067763081';
+var t=document.getElementById('wt-demo-toast'),tm;
+function toast(m){if(!t)return;t.textContent=m;t.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('on')},4800);}
+function isWa(h){return !!h&&(h.indexOf('wa.me')>-1||h.indexOf('api.whatsapp')>-1||h.indexOf('#demo')===0);}
+function kill(){var l=document.querySelectorAll('a[href]');for(var i=0;i<l.length;i++){var a=l[i],h=a.getAttribute('href');if(isWa(h)&&h!=='#demo'){a.setAttribute('href','#demo');a.removeAttribute('target');}}}
+document.addEventListener('click',function(e){
+var el=e.target;
+var a=el&&el.closest?el.closest('a[href]'):null;
+if(a&&isWa(a.getAttribute('href'))){e.preventDefault();e.stopPropagation();toast(MSG);return;}
+var b=el&&el.closest?el.closest('button,[role="button"]'):null;
+if(b){var s=(b.textContent||'').replace(/\s+/g,' ').trim();
+if(/^(تأكيد (الحجز|الطلب|الدور|الإرسال|الحضور)|أكد (الحجز|الطلب)|إرسال (الطلب|الحجز|الرسالة|الاستفسار)|تأكيد)$/.test(s)){e.preventDefault();e.stopPropagation();toast(MSG);}}
+},true);
+document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();toast(MSG);},true);
+var ow=window.open;window.open=function(u){if(isWa(String(u))){toast(MSG);return null;}return ow.apply(window,arguments);};
+kill();setTimeout(kill,700);setTimeout(kill,2000);
+try{new MutationObserver(kill).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+})();</script>
+
+<!-- WebTech 3D showcase -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
+<script>window.__S3D__={"scene":"electronics","colors":{"slab":"#0e141b","neon":"#00e5ff","neon2":"#7df9ff","lime":"#c6ff3d","board":"#0a0e13"},"ambient":"#c8f6ff","ambientI":0.42,"keyColor":"#e8fbff","keyI":2.6,"points":[{"c":"#00e5ff","i":2.8,"p":[-2.2,1.2,2.4],"d":13},{"c":"#c6ff3d","i":1.4,"p":[2.2,-0.4,2.0],"d":11}],"bandBg":"radial-gradient(85% 130% at 50% 0%, #1d3b4c 0%, #122430 62%)","bandLine":"rgba(0,229,255,.22)","capColor":"rgba(232,241,245,.66)","capAccent":"#00e5ff","capInk":"#05070a","caption":"\u0623\u062c\u0647\u0632\u0629 \u0628\u062a\u0644\u0641 \u0641\u064a \u0627\u0644\u0641\u0636\u0627\u0621 \u2014 \u0645\u0634\u0647\u062f \u062b\u0644\u0627\u062b\u064a \u0627\u0644\u0623\u0628\u0639\u0627\u062f","fov":42,"fovMobile":50,"camZ":6.8,"camZMobile":9.2,"camY":1.9,"camYMobile":2.4,"floorY":-1.2,"scale":1.0,"scaleMobile":0.98,"pos":[0,-0.05,0],"posMobile":[0,-0.15,0],"additive":true,"hemi":1.0,"exposure":1.1};</script>
+<script>
+/* ===== WebTech 3D stage — scene builders ===== */
+window.__S3D_BUILD__ = function (g, T, CFG, state, tickers) {
+  var C = CFG.colors || {};
+  var ENVI = 1;
+
+  function M(color, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), roughness: 0.62, metalness: 0.12, envMapIntensity: ENVI
+    }, o || {}));
+  }
+  function EM(color, i, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), emissive: new T.Color(color), emissiveIntensity: i == null ? 1.4 : i,
+      roughness: 0.35, metalness: 0.2, envMapIntensity: ENVI * 0.5
+    }, o || {}));
+  }
+  /* rounded box: segmented box pushed onto a rounded shell */
+  function rbox(w, h, d, r, seg) {
+    seg = seg || 5;
+    var geo = new T.BoxGeometry(w, h, d, seg, seg, seg);
+    var pos = geo.attributes.position, v = new T.Vector3(), inner = new T.Vector3();
+    var hx = w / 2, hy = h / 2, hz = d / 2;
+    r = Math.min(r == null ? 0.08 : r, hx * 0.96, hy * 0.96, hz * 0.96);
+    for (var i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      inner.set(
+        Math.max(-(hx - r), Math.min(hx - r, v.x)),
+        Math.max(-(hy - r), Math.min(hy - r, v.y)),
+        Math.max(-(hz - r), Math.min(hz - r, v.z))
+      );
+      v.sub(inner);
+      if (v.lengthSq() < 1e-9) v.set(0, 0, 0); else v.normalize().multiplyScalar(r);
+      v.add(inner);
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    geo.computeVertexNormals();
+    return geo;
+  }
+  function canvasTex(w, h, draw) {
+    var cv = document.createElement('canvas');
+    cv.width = w; cv.height = h;
+    draw(cv.getContext('2d'), w, h);
+    var t = new T.CanvasTexture(cv);
+    t.wrapS = t.wrapT = T.RepeatWrapping;
+    t.anisotropy = 4;
+    if (T.SRGBColorSpace) t.colorSpace = T.SRGBColorSpace;
+    else if (T.sRGBEncoding) t.encoding = T.sRGBEncoding;
+    return t;
+  }
+  function noiseTex(base, spots, spotCount, size) {
+    return canvasTex(size || 256, size || 256, function (x, w, h) {
+      x.fillStyle = base; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < (spotCount || 900); i++) {
+        x.fillStyle = spots[Math.floor(Math.random() * spots.length)];
+        x.globalAlpha = 0.10 + Math.random() * 0.35;
+        var r = 1 + Math.random() * 7;
+        x.beginPath();
+        x.arc(Math.random() * w, Math.random() * h, r, 0, 6.29);
+        x.fill();
+      }
+      x.globalAlpha = 1;
+    });
+  }
+  function lathe(pts, seg) {
+    return new T.LatheGeometry(pts.map(function (p) { return new T.Vector2(p[0], p[1]); }), seg || 64);
+  }
+  function dust(count, color, spread, size, rise, alpha) {
+    var pos = new Float32Array(count * 3);
+    var spd = new Float32Array(count);
+    for (var i = 0; i < count; i++) {
+      pos[i * 3] = (Math.random() - 0.5) * spread[0];
+      pos[i * 3 + 1] = (Math.random() - 0.5) * spread[1];
+      pos[i * 3 + 2] = (Math.random() - 0.5) * spread[2];
+      spd[i] = 0.25 + Math.random() * 0.9;
+    }
+    var geo = new T.BufferGeometry();
+    geo.setAttribute('position', new T.BufferAttribute(pos, 3));
+    var m = new T.PointsMaterial({
+      color: new T.Color(color), size: size || 0.05, transparent: true,
+      opacity: alpha == null ? 0.85 : alpha, depthWrite: false,
+      blending: CFG.additive === false ? T.NormalBlending : T.AdditiveBlending, sizeAttenuation: true
+    });
+    var pts = new T.Points(geo, m);
+    g.add(pts);
+    return { pts: pts, tick: function (t, dt) {
+      var a = geo.attributes.position.array;
+      for (var i = 0; i < count; i++) {
+        a[i * 3 + 1] += spd[i] * (rise || 0.5) * dt;
+        if (a[i * 3 + 1] > spread[1] / 2) a[i * 3 + 1] = -spread[1] / 2;
+        a[i * 3] += Math.sin(t * 0.6 + i) * 0.0015;
+      }
+      geo.attributes.position.needsUpdate = true;
+    } };
+  }
+  /* soft studio environment so metals have something to reflect */
+  function setEnv(top, mid, bot, glow, inten) {
+    ENVI = inten == null ? 1 : inten;
+    var sc = g.parent;
+    if (!sc) return;
+    try {
+      var t = canvasTex(96, 48, function (x, w, h) {
+        var gr = x.createLinearGradient(0, 0, 0, h);
+        gr.addColorStop(0, top); gr.addColorStop(0.52, mid); gr.addColorStop(1, bot);
+        x.fillStyle = gr; x.fillRect(0, 0, w, h);
+        if (glow) {
+          var rg = x.createRadialGradient(w * 0.3, h * 0.26, 1, w * 0.3, h * 0.26, w * 0.34);
+          rg.addColorStop(0, glow); rg.addColorStop(1, 'rgba(255,255,255,0)');
+          x.fillStyle = rg; x.fillRect(0, 0, w, h);
+        }
+      });
+      t.mapping = T.EquirectangularReflectionMapping;
+      sc.environment = t;
+    } catch (e) {}
+  }
+  function glow(color, intensity, dist, pos) {
+    var sc = g.parent;
+    if (!sc) return null;
+    var pl = new T.PointLight(new T.Color(color), intensity, dist);
+    pl.position.set(pos[0], pos[1], pos[2]);
+    sc.add(pl);
+    return pl;
+  }
+  function woodTex(base, dark, light) {
+    return canvasTex(512, 512, function (x, w, h) {
+      x.fillStyle = base; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < 190; i++) {
+        x.strokeStyle = Math.random() > 0.45 ? dark : light;
+        x.globalAlpha = 0.06 + Math.random() * 0.3;
+        x.lineWidth = 0.6 + Math.random() * 3.4;
+        var y = Math.random() * h;
+        x.beginPath();
+        x.moveTo(0, y);
+        for (var s = 0; s <= w; s += 24) x.lineTo(s, y + Math.sin(s * 0.012 + i) * 5 + (Math.random() - 0.5) * 3);
+        x.stroke();
+      }
+      for (var k = 0; k < 5; k++) {
+        var cx = Math.random() * w, cy = Math.random() * h, rr = 8 + Math.random() * 16;
+        var rg = x.createRadialGradient(cx, cy, 1, cx, cy, rr);
+        rg.addColorStop(0, dark); rg.addColorStop(1, 'rgba(0,0,0,0)');
+        x.globalAlpha = 0.35; x.fillStyle = rg;
+        x.beginPath(); x.arc(cx, cy, rr, 0, 6.29); x.fill();
+      }
+      x.globalAlpha = 1;
+    });
+  }
+
+  var S = {};
+
+  /* ---------- kebdet arena: charcoal grill, skewers of liver ---------- */
+  S.grill = function () {
+    setEnv('#5d6547', '#262a1c', '#0c0e08', 'rgba(255,170,80,.45)', 0.75);
+    var ember = C.core || '#ff6a1a';
+    var neon = C.neon || '#c8ff2e';
+    var floorY = CFG.floorY == null ? -1.6 : CFG.floorY;
+
+    var meatTex = canvasTex(128, 128, function (x, w, h) {
+      x.fillStyle = '#6b2412'; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < 90; i++) {
+        x.fillStyle = ['#7d3018', '#4a160a', '#8f3d1f', '#331004'][i % 4];
+        x.globalAlpha = 0.18 + Math.random() * 0.3;
+        x.beginPath(); x.arc(Math.random() * w, Math.random() * h, 2 + Math.random() * 11, 0, 6.29); x.fill();
+      }
+      x.globalAlpha = 0.85;
+      for (var s = -2; s < 5; s++) {
+        x.strokeStyle = '#1b0903';
+        x.lineWidth = 3 + Math.random() * 3;
+        x.beginPath();
+        x.moveTo(s * 34 - 10, -10);
+        x.lineTo(s * 34 + 26, h + 10);
+        x.stroke();
+      }
+      x.globalAlpha = 1;
+    });
+    var meatMat = new T.MeshStandardMaterial({ map: meatTex, color: 0xffffff, roughness: 0.4, metalness: 0.06 });
+
+    var steel = M('#9aa19c', { metalness: 0.94, roughness: 0.3 });
+    var iron = M('#1b1d18', { metalness: 0.82, roughness: 0.42 });
+    var iron2 = M('#3b3f36', { metalness: 0.9, roughness: 0.3 });
+
+    var grill = new T.Group();
+    for (var l = 0; l < 4; l++) {
+      var leg = new T.Mesh(new T.CylinderGeometry(0.08, 0.08, 1.1, 14), iron2);
+      leg.position.set(l < 2 ? -1.86 : 1.86, floorY + 0.55, l % 2 ? -0.86 : 0.86);
+      leg.rotation.z = (l < 2 ? 1 : -1) * 0.09;
+      grill.add(leg);
+    }
+    var body = new T.Mesh(rbox(4.3, 0.86, 2.34, 0.13, 5), iron);
+    body.position.y = -0.62;
+    grill.add(body);
+    var lip = new T.Mesh(rbox(4.52, 0.17, 2.54, 0.06, 4), iron2);
+    lip.position.y = -0.17;
+    grill.add(lip);
+    var vent = new T.Mesh(new T.CylinderGeometry(0.15, 0.15, 0.05, 20), M('#0d0f0b', { metalness: 0.6, roughness: 0.6 }));
+    vent.rotation.x = Math.PI / 2;
+    vent.position.set(0, -0.62, 1.19);
+    grill.add(vent);
+    var neonLip = new T.Mesh(rbox(3.6, 0.035, 0.035, 0.01, 2), EM(neon, 1.4, { transparent: true, opacity: 0.85 }));
+    neonLip.position.set(0, -0.2, 1.3);
+    grill.add(neonLip);
+    g.add(grill);
+
+    /* coal bed */
+    var coals = new T.Group();
+    for (var c = 0; c < 62; c++) {
+      var hot = Math.random();
+      var coal = new T.Mesh(rbox(0.24 + Math.random() * 0.14, 0.16, 0.22 + Math.random() * 0.12, 0.05, 2),
+        hot > 0.5 ? EM(ember, 1.3 + Math.random() * 1.4, { roughness: 0.9, metalness: 0.05 })
+                   : M(hot > 0.3 ? '#2b1a11' : '#171410', { roughness: 0.95, metalness: 0.05 }));
+      coal.position.set((Math.random() - 0.5) * 3.9, -0.22 + Math.random() * 0.06, (Math.random() - 0.5) * 2.0);
+      coal.rotation.set(Math.random() * 0.5, Math.random() * 3, Math.random() * 0.4);
+      coals.add(coal);
+    }
+    g.add(coals);
+    var emberLight = glow(ember, 3.2, 5.2, [0, -0.25, 0.1]);
+
+    /* grate */
+    var grate = new T.Group();
+    for (var i = 0; i < 15; i++) {
+      var bar = new T.Mesh(new T.CylinderGeometry(0.032, 0.032, 2.3, 10), steel);
+      bar.rotation.x = Math.PI / 2;
+      bar.position.set(-1.96 + i * 0.28, 0.0, 0);
+      grate.add(bar);
+    }
+    for (var sp = 0; sp < 2; sp++) {
+      var spine = new T.Mesh(new T.CylinderGeometry(0.036, 0.036, 4.2, 10), steel);
+      spine.rotation.z = Math.PI / 2;
+      spine.position.set(0, -0.02, sp ? 0.85 : -0.85);
+      grate.add(spine);
+    }
+    g.add(grate);
+
+    /* skewers: liver chunks with tomato and pepper, real thickness */
+    var skewers = new T.Group();
+    var tomatoMat = M('#b8331f', { roughness: 0.28, metalness: 0.04 });
+    var pepperMat = M('#3f6b2a', { roughness: 0.35, metalness: 0.05 });
+    var onionMat = M('#e6d6b6', { roughness: 0.5 });
+    var layout = [-0.66, 0, 0.66];
+    layout.forEach(function (z, si) {
+      var row = new T.Group();
+      var rod = new T.Mesh(new T.CylinderGeometry(0.028, 0.028, 4.1, 10), steel);
+      rod.rotation.z = Math.PI / 2;
+      row.add(rod);
+      var loop = new T.Mesh(new T.TorusGeometry(0.11, 0.024, 8, 20), steel);
+      loop.position.x = -2.02;
+      loop.rotation.y = Math.PI / 2;
+      row.add(loop);
+      var items = ['m', 'm', 't', 'm', 'p', 'm', 'm', 'o'];
+      var x0 = -1.48;
+      for (var k = 0; k < items.length; k++) {
+        var px = x0 + k * 0.42;
+        var it;
+        if (items[k] === 'm') {
+          it = new T.Mesh(rbox(0.38, 0.34, 0.34, 0.1, 3), meatMat);
+          it.rotation.set(Math.random() * 0.5, Math.random() * 3, Math.random() * 0.5);
+        } else if (items[k] === 't') {
+          it = new T.Mesh(new T.SphereGeometry(0.17, 20, 16), tomatoMat);
+          it.scale.set(1, 0.92, 1);
+        } else if (items[k] === 'p') {
+          it = new T.Mesh(rbox(0.28, 0.26, 0.26, 0.1, 3), pepperMat);
+          it.rotation.y = 0.7;
+        } else {
+          it = new T.Mesh(new T.SphereGeometry(0.15, 18, 14), onionMat);
+          it.scale.set(1, 0.7, 1);
+        }
+        it.position.set(px, 0, 0);
+        row.add(it);
+      }
+      row.position.set(0, 0.2, z);
+      row.rotation.y = (si - 1) * 0.06;
+      row.rotation.z = si === 1 ? 0.03 : -0.02;
+      row.userData.baseY = row.position.y;
+      row.userData.ph = si * 1.9;
+      skewers.add(row);
+    });
+    g.add(skewers);
+
+    /* tongs leaning on the rim */
+    var tongs = new T.Group();
+    var tongMetal = M('#33372e', { metalness: 0.9, roughness: 0.34 });
+    for (var ta = 0; ta < 2; ta++) {
+      var armG = new T.Group();
+      var arm = new T.Mesh(rbox(0.09, 1.45, 0.07, 0.035, 3), tongMetal);
+      arm.position.y = -0.72;
+      armG.add(arm);
+      armG.rotation.z = ta ? -0.11 : 0.11;
+      tongs.add(armG);
+    }
+    var pivot = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 0.24, 14), steel);
+    pivot.rotation.x = Math.PI / 2;
+    pivot.position.y = 0.02;
+    tongs.add(pivot);
+    tongs.position.set(1.95, -0.42, 1.12);
+    tongs.rotation.set(0.3, -0.35, -0.5);
+    g.add(tongs);
+
+    var em = dust(130, '#ff9a4a', [4.2, 3.0, 2.4], 0.045, 0.7, 0.8);
+    var ash = dust(60, '#cfe6a0', [3.6, 2.2, 2.2], 0.03, 0.3, 0.35);
+
+    tickers.push(function (t, dt) {
+      skewers.children.forEach(function (row, i) {
+        row.position.y = row.userData.baseY + Math.sin(t * 0.8 + row.userData.ph) * 0.025;
+      });
+      coals.children.forEach(function (cl, i) {
+        if (cl.material.emissiveIntensity > 0.5) {
+          cl.material.emissiveIntensity = 1.0 + Math.abs(Math.sin(t * 2.4 + i * 1.7)) * 1.2;
+        }
+      });
+      if (emberLight) emberLight.intensity = 2.8 + Math.sin(t * 3.1) * 0.9;
+      em.tick(t, dt);
+      ash.tick(t, dt);
+    });
+  };
+
+  /* ---------- koshari: clay bowl filled with layered koshari ---------- */
+  S.koshari = function () {
+    setEnv('#6a4c30', '#2f2013', '#100b06', 'rgba(255,205,150,.3)', 0.4);
+    var floorY = CFG.floorY == null ? -1.2 : CFG.floorY;
+    var woodMap = woodTex('#5c3a1e', '#33200e', '#7a5028');
+    woodMap.repeat.set(2, 2);
+
+    var trivet = new T.Mesh(new T.CylinderGeometry(1.66, 1.68, 0.16, 64),
+      new T.MeshStandardMaterial({ map: woodMap, roughness: 0.88, metalness: 0.04, envMapIntensity: ENVI }));
+    trivet.position.y = floorY + 0.08;
+    g.add(trivet);
+    var trivetEdge = new T.Mesh(new T.TorusGeometry(1.66, 0.04, 8, 64), M('#2e1c0d', { roughness: 0.95 }));
+    trivetEdge.rotation.x = Math.PI / 2;
+    trivetEdge.position.y = floorY + 0.16;
+    g.add(trivetEdge);
+
+    var bowl = new T.Group();
+    var clayMap = noiseTex('#b5622f', ['#9c4c24', '#c87540', '#84391a', '#d18d5c'], 460, 256);
+    clayMap.repeat.set(3, 2);
+    var clay = new T.MeshStandardMaterial({ map: clayMap, roughness: 0.78, metalness: 0.05, side: T.DoubleSide, envMapIntensity: ENVI * 0.6 });
+    var prof = [
+      [0.00, 0.00], [0.62, 0.00], [0.72, 0.06], [0.86, 0.16], [1.00, 0.34],
+      [1.14, 0.56], [1.28, 0.80], [1.38, 1.00], [1.44, 1.14],
+      [1.32, 1.14], [1.28, 1.00], [1.18, 0.79], [1.04, 0.57], [0.87, 0.36], [0.60, 0.22], [0.00, 0.18]
+    ];
+    var shell = new T.Mesh(lathe(prof, 72), clay);
+    bowl.add(shell);
+    var rimBand = new T.Mesh(new T.TorusGeometry(1.38, 0.045, 10, 80), M('#7d3c1c', { roughness: 0.84 }));
+    rimBand.rotation.x = Math.PI / 2;
+    rimBand.position.y = 1.1;
+    bowl.add(rimBand);
+    bowl.position.y = floorY + 0.16;
+    g.add(bowl);
+
+    /* the food fills the bowl and mounds above the rim, one textured band per layer */
+    var riceTex = noiseTex('#cbb488', ['#b89f70', '#ddcaa4', '#a68a5c'], 900, 128);
+    riceTex.repeat.set(5, 5);
+    var lentilTex = noiseTex('#4e3115', ['#3d2410', '#603f20', '#2d1a09'], 950, 128);
+    lentilTex.repeat.set(5, 5);
+    var pastaTex = noiseTex('#c07a1c', ['#a86412', '#d9973a', '#8f520c'], 880, 128);
+    pastaTex.repeat.set(6, 6);
+
+    function band(pts, tex, rough) {
+      var m = new T.Mesh(lathe(pts, 72), new T.MeshStandardMaterial({
+        map: tex, roughness: rough == null ? 0.88 : rough, metalness: 0.04, envMapIntensity: ENVI * 0.45
+      }));
+      bowl.add(m);
+      return m;
+    }
+    /* fill inside the bowl (hidden by the wall) */
+    band([[0.00, 0.16], [0.55, 0.20], [0.86, 0.35], [1.04, 0.57], [1.18, 0.79], [1.28, 1.00], [1.31, 1.13]], riceTex);
+    /* visible layers: rice, lentils, pasta */
+    band([[1.31, 1.12], [1.26, 1.24], [1.16, 1.31]], riceTex);
+    band([[1.16, 1.30], [0.98, 1.38]], lentilTex);
+    band([[0.98, 1.37], [0.72, 1.44], [0.46, 1.48]], pastaTex);
+
+    /* glossy tomato sauce crown with drips over the rim */
+    var sauceTex = noiseTex('#c0301a', ['#9a1f0d', '#d8482e', '#a8220f'], 520, 128);
+    sauceTex.repeat.set(4, 4);
+    var sauceMat = new T.MeshStandardMaterial({ map: sauceTex, roughness: 0.22, metalness: 0.14, envMapIntensity: ENVI * 1.4 });
+    var sauce = new T.Mesh(new T.SphereGeometry(0.56, 40, 24), sauceMat);
+    sauce.scale.set(1, 0.5, 1);
+    sauce.position.y = 1.4;
+    bowl.add(sauce);
+    for (var d = 0; d < 7; d++) {
+      var a = d * 0.9 + 0.4;
+      var drip = new T.Mesh(new T.CapsuleGeometry(0.075, 0.34, 6, 12), sauceMat);
+      drip.position.set(Math.cos(a) * 0.92, 1.24, Math.sin(a) * 0.92);
+      drip.rotation.z = Math.cos(a) * 0.55;
+      drip.rotation.x = -Math.sin(a) * 0.55;
+      bowl.add(drip);
+    }
+
+    /* crisp onion rings + chickpeas sitting on the mound */
+    var crisp = new T.Group();
+    var crispMat = M('#d99a30', { roughness: 0.72, metalness: 0.06 });
+    for (var i = 0; i < 30; i++) {
+      var ring = new T.Mesh(new T.TorusGeometry(0.06 + Math.random() * 0.045, 0.022, 7, 14), crispMat);
+      var aa = Math.random() * 6.28, r2 = 0.42 + Math.random() * 0.62;
+      var yy = 1.44 - Math.pow(r2 / 1.3, 2) * 0.3;
+      ring.position.set(Math.cos(aa) * r2, yy, Math.sin(aa) * r2);
+      ring.rotation.set(Math.random() * 3, Math.random() * 3, Math.random() * 3);
+      crisp.add(ring);
+    }
+    var peaMat = M('#dcc78c', { roughness: 0.74 });
+    for (var p = 0; p < 9; p++) {
+      var pea = new T.Mesh(new T.SphereGeometry(0.062, 12, 10), peaMat);
+      var pa = Math.random() * 6.28, pr = 0.45 + Math.random() * 0.6;
+      var py = 1.44 - Math.pow(pr / 1.3, 2) * 0.3;
+      pea.position.set(Math.cos(pa) * pr, py, Math.sin(pa) * pr);
+      pea.scale.set(1, 0.8, 1);
+      crisp.add(pea);
+    }
+    bowl.add(crisp);
+
+    /* spoon resting against the rim */
+    var spoon = new T.Group();
+    var spoonMetal = M('#c2c8cc', { metalness: 0.95, roughness: 0.24 });
+    var dish = new T.Mesh(new T.SphereGeometry(0.2, 24, 16, 0, 6.28, 0, Math.PI / 2), spoonMetal);
+    dish.scale.set(1, 0.4, 0.68);
+    spoon.add(dish);
+    var handle = new T.Mesh(new T.CylinderGeometry(0.026, 0.042, 1.05, 12), spoonMetal);
+    handle.rotation.z = Math.PI / 2;
+    handle.position.x = 0.6;
+    spoon.add(handle);
+    spoon.position.set(1.36, floorY + 1.34, 0.52);
+    spoon.rotation.set(0.12, -0.55, 0.2);
+    g.add(spoon);
+
+    var steam = dust(70, C.steam || '#ffe9bd', [2.0, 2.4, 2.0], 0.05, 0.5, 0.2);
+
+    tickers.push(function (t, dt) {
+      bowl.rotation.y = Math.sin(t * 0.26) * 0.3;
+      crisp.rotation.y = t * 0.04;
+      steam.tick(t, dt);
+    });
+  };
+
+  /* ---------- abou zeid bakery: scored loaf on a wooden board ---------- */
+  S.bakery = function () {
+    setEnv('#a08c74', '#5e4c39', '#241a11', 'rgba(255,255,255,.4)', 0.32);
+    var floorY = CFG.floorY == null ? -1.15 : CFG.floorY;
+    var woodMap = woodTex('#8a5a2b', '#5a3616', '#a8763e');
+    woodMap.repeat.set(2.4, 1.6);
+
+    var board = new T.Mesh(rbox(4.7, 0.24, 2.5, 0.08, 4),
+      new T.MeshStandardMaterial({ map: woodMap, roughness: 0.8, metalness: 0.04 }));
+    board.position.y = floorY + 0.13;
+    board.rotation.y = -0.06;
+    g.add(board);
+
+    /* crust texture: mottled bake, flour dust, char specks */
+    var crustTex = canvasTex(512, 512, function (x, w, h) {
+      x.fillStyle = '#96581d'; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < 1400; i++) {
+        x.fillStyle = ['#84450f', '#b3701f', '#6b3409', '#c08a45', '#572805'][i % 5];
+        x.globalAlpha = 0.08 + Math.random() * 0.3;
+        x.beginPath(); x.arc(Math.random() * w, Math.random() * h, 2 + Math.random() * 16, 0, 6.29); x.fill();
+      }
+      for (var f = 0; f < 60; f++) {
+        x.fillStyle = '#f7e7c4';
+        x.globalAlpha = 0.05 + Math.random() * 0.16;
+        x.beginPath(); x.ellipse(Math.random() * w, Math.random() * h, 12 + Math.random() * 40, 6 + Math.random() * 20, Math.random() * 3, 0, 6.29); x.fill();
+      }
+      for (var s = 0; s < 900; s++) {
+        x.fillStyle = Math.random() > 0.5 ? '#5d3208' : '#f3dfb4';
+        x.globalAlpha = 0.15 + Math.random() * 0.5;
+        x.fillRect(Math.random() * w, Math.random() * h, 1.5 + Math.random() * 2, 1.5 + Math.random() * 2);
+      }
+      x.globalAlpha = 1;
+    });
+    crustTex.repeat.set(2, 1);
+
+    /* loaf body: sphere squashed into a loaf, ends tapered, scores carved in */
+    var RX = 1.95, RY = 0.95, RZ = 1.02, PHI = 0.3;
+    var geo = new T.SphereGeometry(1, 132, 78);
+    geo.scale(RX, RY, RZ);
+    var pos = geo.attributes.position, v = new T.Vector3();
+    for (var i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      var tx = Math.min(1, Math.abs(v.x) / RX);
+      var taper = 1 - Math.pow(tx, 2.6) * 0.24;
+      v.y *= taper;
+      v.z *= 1 - Math.pow(tx, 2.6) * 0.26;
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    /* four diagonal scores carved into the top, each opening a pale crumb line */
+    var offs = [-1.02, -0.34, 0.34, 1.02];
+    var n = new T.Vector2(Math.cos(PHI), Math.sin(PHI));
+    var halfW = 0.17;
+    var vcol = new Float32Array(pos.count * 3);
+    var crumb = new T.Color('#f0d8a8'), white = new T.Color('#ffffff');
+    for (var k = 0; k < pos.count; k++) {
+      v.fromBufferAttribute(pos, k);
+      var best = 99;
+      if (v.y > 0.02) {
+        var sv = v.x * n.x + v.z * n.y;
+        for (var j = 0; j < offs.length; j++) best = Math.min(best, Math.abs(sv - offs[j]));
+      }
+      var cc = white;
+      if (best < halfW) {
+        var f = 1 - Math.pow(best / halfW, 1.6);
+        v.y -= 0.3 * f * Math.min(1, v.y / 0.3);
+        /* open the cut: push the shoulders outward */
+        v.x += n.x * 0.032 * f;
+        v.z += n.y * 0.032 * f;
+        pos.setXYZ(k, v.x, v.y, v.z);
+        cc = crumb;
+      } else if (best < halfW * 1.35) {
+        cc = crumb;
+      }
+      vcol[k * 3] = cc.r; vcol[k * 3 + 1] = cc.g; vcol[k * 3 + 2] = cc.b;
+    }
+    geo.setAttribute('color', new T.BufferAttribute(vcol, 3));
+    geo.computeVertexNormals();
+    var loafMat = new T.MeshStandardMaterial({
+      map: crustTex, bumpMap: crustTex, bumpScale: 0.07, roughness: 0.84, metalness: 0.03,
+      vertexColors: true, envMapIntensity: ENVI
+    });
+    var loaf = new T.Mesh(geo, loafMat);
+    loaf.position.y = floorY + 0.3;
+    g.add(loaf);
+
+    /* sesame seeds sitting on the real surface */
+    var seedMat = M('#f6e6c0', { roughness: 0.55, metalness: 0.04 });
+    var seeds = new T.Group();
+    for (var sd = 0; sd < 110; sd++) {
+      var ax = (Math.random() - 0.5) * 4.0;
+      var az = (Math.random() - 0.5) * 1.7;
+      var nx = ax / RX, nz = az / RZ;
+      var rr = nx * nx + nz * nz;
+      if (rr > 0.92) continue;
+      var txx = Math.min(1, Math.abs(ax) / RX);
+      var hh = RY * Math.sqrt(1 - rr) * (1 - Math.pow(txx, 2.6) * 0.42);
+      var near = 99;
+      for (var j2 = 0; j2 < offs.length; j2++) near = Math.min(near, Math.abs(ax * n.x + az * n.y - offs[j2]));
+      if (near < 0.17) continue;
+      var seed = new T.Mesh(new T.SphereGeometry(0.038, 8, 6), seedMat);
+      seed.scale.set(1, 0.42, 1.6);
+      seed.position.set(ax, hh - 0.005, az);
+      seed.rotation.set((Math.random() - 0.5) * 0.6, Math.random() * 3.14, (Math.random() - 0.5) * 0.5);
+      seeds.add(seed);
+    }
+    seeds.position.y = floorY + 0.3;
+    g.add(seeds);
+
+    /* a small round baladi roll behind */
+    var rollGeo = new T.SphereGeometry(0.5, 40, 28);
+    rollGeo.scale(1, 0.66, 1);
+    var rollMat = new T.MeshStandardMaterial({ map: crustTex, bumpMap: crustTex, bumpScale: 0.06, roughness: 0.85, metalness: 0.03, envMapIntensity: ENVI });
+    var roll = new T.Mesh(rollGeo, rollMat);
+    roll.position.set(-1.92, floorY + 0.28, 0.55);
+    roll.rotation.set(0.2, 0.6, 0.1);
+    g.add(roll);
+
+    /* flour dust on the board */
+    var flourTex = canvasTex(128, 128, function (x, w, h) {
+      var rg = x.createRadialGradient(w / 2, h / 2, 2, w / 2, h / 2, w / 2);
+      rg.addColorStop(0, 'rgba(255,248,232,.92)');
+      rg.addColorStop(0.55, 'rgba(255,244,222,.42)');
+      rg.addColorStop(1, 'rgba(255,244,222,0)');
+      x.fillStyle = rg; x.fillRect(0, 0, w, h);
+    });
+    for (var fl = 0; fl < 7; fl++) {
+      var patch = new T.Mesh(new T.PlaneGeometry(0.9 + Math.random() * 1.5, 0.6 + Math.random() * 1.1),
+        new T.MeshStandardMaterial({ map: flourTex, transparent: true, roughness: 1, metalness: 0, depthWrite: false, opacity: 0.85 }));
+      patch.rotation.x = -Math.PI / 2;
+      patch.rotation.z = Math.random() * 3;
+      patch.position.set((Math.random() - 0.5) * 4.4, floorY + 0.27, (Math.random() - 0.5) * 2.2);
+      g.add(patch);
+    }
+
+    var mote = dust(90, '#fff6e2', [4.6, 2.8, 2.6], 0.038, 0.2, 0.45);
+    tickers.push(function (t, dt) {
+      loaf.rotation.y = Math.sin(t * 0.3) * 0.16;
+      roll.rotation.y = 0.6 + Math.sin(t * 0.4 + 1.2) * 0.2;
+      mote.tick(t, dt);
+    });
+  };
+
+  /* ---------- doc mobile: phone opened up into its parts ---------- */
+  S.phone = function () {
+    setEnv('#c3cae4', '#8b93b8', '#3a3f5e', 'rgba(200,210,255,.5)', 0.6);
+    var floorY = CFG.floorY == null ? -1.15 : CFG.floorY;
+    var W = 1.86, H = 2.8, T0 = 0.1;
+
+    var glassMat = new T.MeshStandardMaterial({ color: new T.Color(C.glass || '#dfe3f5'), metalness: 0.55, roughness: 0.1, transparent: true, opacity: 0.6 });
+    var frameMat = M(C.frame || '#2b3155', { metalness: 0.85, roughness: 0.3 });
+    var backMat = M(C.back || '#ece7ff', { metalness: 0.45, roughness: 0.28 });
+    var violet = M(C.violet || '#6a4cff', { metalness: 0.3, roughness: 0.35 });
+    var mint = M(C.mint || '#0fbf8f', { metalness: 0.35, roughness: 0.35 });
+    var steel = M('#b9c0d6', { metalness: 0.96, roughness: 0.18 });
+
+    var pcbTex = canvasTex(256, 384, function (x, w, h) {
+      x.fillStyle = '#0f7d63'; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#0b5c48'; x.lineWidth = 2;
+      for (var i = 0; i < 40; i++) {
+        x.beginPath();
+        var sx = Math.random() * w, sy = Math.random() * h;
+        x.moveTo(sx, sy);
+        x.lineTo(sx + (Math.random() - 0.5) * 90, sy);
+        x.lineTo(sx + (Math.random() - 0.5) * 90, sy + (Math.random() - 0.5) * 120);
+        x.stroke();
+      }
+      x.fillStyle = '#e0b64a';
+      for (var p = 0; p < 90; p++) { x.globalAlpha = 0.6; x.fillRect(Math.random() * w, Math.random() * h, 5, 5); }
+      x.globalAlpha = 1;
+    });
+
+    var stack = new T.Group();
+    var layers = [];
+
+    /* 1. back cover with camera module */
+    var back = new T.Group();
+    back.add(new T.Mesh(rbox(W, H, T0, 0.26, 4), backMat));
+    var cam = new T.Mesh(rbox(0.66, 0.66, 0.07, 0.1, 3), M('#2a2f4d', { metalness: 0.7, roughness: 0.3 }));
+    cam.position.set(-0.42, H / 2 - 0.52, T0 / 2 + 0.02);
+    back.add(cam);
+    for (var cl = 0; cl < 2; cl++) {
+      var ring = new T.Mesh(new T.TorusGeometry(0.14, 0.032, 8, 24), steel);
+      ring.position.set(-0.6 + cl * 0.36, H / 2 - 0.44, T0 / 2 + 0.07);
+      back.add(ring);
+      var lens = new T.Mesh(new T.CylinderGeometry(0.1, 0.1, 0.03, 20), M('#0a0f22', { metalness: 0.6, roughness: 0.15 }));
+      lens.rotation.x = Math.PI / 2;
+      lens.position.set(-0.6 + cl * 0.36, H / 2 - 0.44, T0 / 2 + 0.07);
+      back.add(lens);
+    }
+    var flash = new T.Mesh(new T.SphereGeometry(0.05, 12, 10), EM('#fff4d0', 0.7));
+    flash.position.set(-0.42, H / 2 - 0.72, T0 / 2 + 0.06);
+    back.add(flash);
+    layers.push(back);
+
+    /* 2. battery */
+    var bat = new T.Group();
+    bat.add(new T.Mesh(rbox(1.58, 2.3, 0.22, 0.07, 3), violet));
+    var label = new T.Mesh(rbox(1.16, 0.4, 0.02, 0.02, 2), mint);
+    label.position.set(0, 0.1, 0.115);
+    bat.add(label);
+    var tab = new T.Mesh(rbox(0.34, 0.16, 0.03, 0.02, 2), M('#c8c2ff', { metalness: 0.5, roughness: 0.4 }));
+    tab.position.set(0.36, 1.16, 0.0);
+    bat.add(tab);
+    layers.push(bat);
+
+    /* 3. logic board */
+    var board = new T.Group();
+    board.add(new T.Mesh(rbox(1.72, 2.52, 0.06, 0.03, 3),
+      new T.MeshStandardMaterial({ map: pcbTex, roughness: 0.62, metalness: 0.3 })));
+    var chipSpecs = [[0.52, 0.46, -0.3, 0.72], [0.36, 0.3, 0.42, 0.55], [0.3, 0.24, -0.36, -0.1], [0.26, 0.2, 0.4, -0.3]];
+    chipSpecs.forEach(function (cs) {
+      var chip = new T.Mesh(rbox(cs[0], cs[1], 0.09, 0.02, 2), M('#141a2e', { metalness: 0.55, roughness: 0.35 }));
+      chip.position.set(cs[2], cs[3], 0.07);
+      board.add(chip);
+    });
+    var shield = new T.Mesh(rbox(0.6, 0.5, 0.1, 0.02, 2), M('#c3c8d6', { metalness: 0.95, roughness: 0.24 }));
+    shield.position.set(0.34, 0.9, 0.07);
+    board.add(shield);
+    for (var sc = 0; sc < 4; sc++) {
+      var screw = new T.Mesh(new T.CylinderGeometry(0.05, 0.05, 0.04, 14), steel);
+      screw.rotation.x = Math.PI / 2;
+      screw.position.set(sc < 2 ? -0.68 : 0.68, sc % 2 ? -1.0 : 1.0, 0.06);
+      board.add(screw);
+    }
+    var ribbon = new T.Mesh(rbox(0.6, 0.16, 0.02, 0.01, 2), M('#c8a35a', { metalness: 0.5, roughness: 0.5 }));
+    ribbon.position.set(-0.1, -0.9, 0.06);
+    board.add(ribbon);
+    layers.push(board);
+
+    /* 4. mid frame */
+    var frame = new T.Group();
+    var topBar = new T.Mesh(rbox(W, 0.13, 0.13, 0.05, 3), frameMat);
+    topBar.position.y = H / 2 - 0.065;
+    frame.add(topBar);
+    var bottom = new T.Mesh(rbox(W, 0.13, 0.13, 0.05, 3), frameMat);
+    bottom.position.y = -H / 2 + 0.065;
+    frame.add(bottom);
+    var left = new T.Mesh(rbox(0.13, H - 0.13, 0.13, 0.05, 3), frameMat);
+    left.position.set(-W / 2 + 0.065, 0, 0);
+    frame.add(left);
+    var right = left.clone();
+    right.position.x = W / 2 - 0.065;
+    frame.add(right);
+    var button = new T.Mesh(rbox(0.05, 0.3, 0.08, 0.02, 2), steel);
+    button.position.set(-W / 2 - 0.02, -0.4, 0);
+    frame.add(button);
+    layers.push(frame);
+
+    /* 5. display */
+    var screen = new T.Group();
+    screen.add(new T.Mesh(rbox(W, H, 0.08, 0.24, 4), frameMat));
+    var wallpaper = canvasTex(256, 400, function (x, w, h) {
+      var g1 = x.createLinearGradient(0, 0, w, h);
+      g1.addColorStop(0, '#1a1140'); g1.addColorStop(0.55, '#3a2a86'); g1.addColorStop(1, '#0f7d63');
+      x.fillStyle = g1; x.fillRect(0, 0, w, h);
+      x.globalAlpha = 0.5;
+      x.fillStyle = '#6a4cff';
+      x.beginPath(); x.arc(w * 0.7, h * 0.24, 66, 0, 6.29); x.fill();
+      x.fillStyle = '#0fbf8f';
+      x.beginPath(); x.arc(w * 0.3, h * 0.66, 82, 0, 6.29); x.fill();
+      x.globalAlpha = 1;
+      x.fillStyle = 'rgba(255,255,255,.9)';
+      x.fillRect(w * 0.12, h * 0.78, w * 0.5, 8);
+      x.fillRect(w * 0.12, h * 0.83, w * 0.34, 8);
+    });
+    var disp = new T.Mesh(new T.PlaneGeometry(W - 0.18, H - 0.18),
+      new T.MeshStandardMaterial({ map: wallpaper, emissive: 0xffffff, emissiveMap: wallpaper, emissiveIntensity: 0.55, roughness: 0.2, metalness: 0.1 }));
+    disp.position.z = 0.045;
+    screen.add(disp);
+    var glass = new T.Mesh(rbox(W, H, 0.03, 0.24, 4), glassMat);
+    glass.position.z = 0.06;
+    screen.add(glass);
+    layers.push(screen);
+
+    /* place the layers: exploded along the phone's depth, seen at a 3/4 angle */
+    var gap = 1.15;
+    layers.forEach(function (l, i) {
+      l.position.set((i - 2) * 0.06, (i - 2) * 0.17, (i - 2) * gap);
+      l.rotation.x = -0.05;
+      l.userData.z = (i - 2) * gap;
+      l.userData.y = (i - 2) * 0.17;
+      stack.add(l);
+    });
+    stack.position.y = floorY + 1.5;
+    stack.rotation.set(0.16, -0.62, 0);
+    g.add(stack);
+
+    /* screwdriver, right beside the stack */
+    var tool = new T.Group();
+    var handle = new T.Mesh(rbox(0.2, 0.62, 0.2, 0.08, 3), violet);
+    handle.position.y = 0.62;
+    tool.add(handle);
+    var shaft = new T.Mesh(new T.CylinderGeometry(0.042, 0.042, 1.15, 14), steel);
+    shaft.position.y = -0.12;
+    tool.add(shaft);
+    var tip = new T.Mesh(new T.CylinderGeometry(0.042, 0.012, 0.16, 12), steel);
+    tip.position.y = -0.77;
+    tool.add(tip);
+    tool.position.set(2.05, floorY + 1.3, 0.35);
+    tool.rotation.set(0.1, 0.3, -0.55);
+    g.add(tool);
+
+    /* three loose screws on the desk */
+    for (var ls = 0; ls < 3; ls++) {
+      var loose = new T.Mesh(new T.CylinderGeometry(0.06, 0.06, 0.05, 14), steel);
+      loose.position.set(-1.5 + ls * 0.35, floorY + 0.03, 0.9 - ls * 0.25);
+      loose.rotation.x = Math.PI / 2;
+      g.add(loose);
+    }
+
+    var motes = dust(70, '#9fb0ff', [3.4, 2.6, 2.6], 0.03, 0.3, 0.4);
+    tickers.push(function (t, dt) {
+      var ex = 0.88 + Math.sin(t * 0.5) * 0.14;
+      layers.forEach(function (l, i) {
+        l.position.z = l.userData.z * ex;
+        l.position.y = l.userData.y * ex;
+      });
+      stack.rotation.y = -0.62 + Math.sin(t * 0.24) * 0.1;
+      tool.rotation.y = 0.3 + Math.sin(t * 0.35) * 0.16;
+      motes.tick(t, dt);
+    });
+  };
+
+  /* ---------- volt electronics: open laptop on a desk pad ---------- */
+  S.electronics = function () {
+    setEnv('#1d3a4a', '#0e1c25', '#05070a', 'rgba(0,229,255,.45)', 0.85);
+    var floorY = CFG.floorY == null ? -1.2 : CFG.floorY;
+    var neon = C.neon || '#00e5ff';
+    var lime = C.lime || '#c6ff3d';
+    var shell = M('#161c24', { metalness: 0.86, roughness: 0.3 });
+    var shell2 = M('#0f141b', { metalness: 0.8, roughness: 0.38 });
+    var keyMat = M('#222b36', { metalness: 0.5, roughness: 0.45 });
+
+    var pad = new T.Mesh(rbox(5.0, 0.1, 3.3, 0.12, 3), M('#0a0e13', { metalness: 0.55, roughness: 0.55 }));
+    pad.position.y = floorY + 0.05;
+    g.add(pad);
+    var padEdge = new T.Mesh(rbox(4.2, 0.018, 0.05, 0.01, 2), EM(neon, 1.2, { transparent: true, opacity: 0.7 }));
+    padEdge.position.set(0, floorY + 0.11, 1.5);
+    g.add(padEdge);
+
+    /* base */
+    var base = new T.Mesh(rbox(3.7, 0.18, 2.35, 0.09, 4), shell);
+    base.position.set(0, floorY + 0.26, 0.15);
+    g.add(base);
+    var deck = new T.Mesh(rbox(3.4, 0.02, 2.05, 0.03, 2), M('#0c1117', { metalness: 0.6, roughness: 0.45 }));
+    deck.position.set(0, floorY + 0.36, 0.12);
+    g.add(deck);
+
+    /* keyboard */
+    var keys = new T.Group();
+    for (var r = 0; r < 5; r++) {
+      for (var c = 0; c < 14; c++) {
+        var key = new T.Mesh(rbox(0.19, 0.045, 0.17, 0.02, 2), keyMat);
+        key.position.set(-1.45 + c * 0.223, 0, -0.62 + r * 0.205);
+        keys.add(key);
+      }
+    }
+    var space = new T.Mesh(rbox(1.2, 0.045, 0.17, 0.02, 2), keyMat);
+    space.position.set(0.1, 0, -0.62 + 5 * 0.205);
+    keys.add(space);
+    keys.position.set(0, floorY + 0.39, 0.16);
+    g.add(keys);
+
+    var trackpad = new T.Mesh(rbox(0.95, 0.015, 0.6, 0.03, 2), M('#33404f', { metalness: 0.75, roughness: 0.28 }));
+    trackpad.position.set(0, floorY + 0.38, 0.78);
+    g.add(trackpad);
+
+    var glowStrip = new T.Mesh(rbox(3.3, 0.03, 0.05, 0.01, 2), EM(neon, 1.5));
+    glowStrip.position.set(0, floorY + 0.2, 1.32);
+    g.add(glowStrip);
+
+    /* hinge */
+    var hinge = new T.Mesh(new T.CylinderGeometry(0.075, 0.075, 3.1, 16), M('#2b3441', { metalness: 0.9, roughness: 0.25 }));
+    hinge.rotation.z = Math.PI / 2;
+    hinge.position.set(0, floorY + 0.33, -0.95);
+    g.add(hinge);
+
+    /* screen */
+    var lid = new T.Group();
+    var lidBack = new T.Mesh(rbox(3.7, 2.4, 0.09, 0.09, 4), shell);
+    lidBack.position.y = 1.2;
+    lid.add(lidBack);
+    var uiTex = canvasTex(512, 320, function (x, w, h) {
+      var g1 = x.createLinearGradient(0, 0, w, h);
+      g1.addColorStop(0, '#0a1520'); g1.addColorStop(1, '#123543');
+      x.fillStyle = g1; x.fillRect(0, 0, w, h);
+      x.strokeStyle = 'rgba(0,229,255,.35)';
+      x.lineWidth = 2;
+      for (var i = 0; i < 5; i++) {
+        x.beginPath(); x.moveTo(0, 60 + i * 52); x.lineTo(w, 60 + i * 52); x.stroke();
+      }
+      x.fillStyle = '#00e5ff';
+      for (var b = 0; b < 9; b++) {
+        var bh = 30 + Math.random() * 130;
+        x.globalAlpha = 0.75;
+        x.fillRect(40 + b * 50, h - 40 - bh, 26, bh);
+      }
+      x.globalAlpha = 1;
+      x.fillStyle = '#c6ff3d';
+      x.beginPath(); x.moveTo(20, 150); x.lineTo(140, 110); x.lineTo(260, 140); x.lineTo(380, 80); x.lineTo(490, 96); x.stroke();
+      x.strokeStyle = '#c6ff3d'; x.lineWidth = 4; x.stroke();
+      x.fillStyle = 'rgba(0,229,255,.9)';
+      x.fillRect(40, 34, 150, 10);
+      x.fillStyle = 'rgba(255,255,255,.55)';
+      x.fillRect(40, 52, 90, 8);
+    });
+    var disp = new T.Mesh(new T.PlaneGeometry(3.42, 2.12),
+      new T.MeshStandardMaterial({ map: uiTex, emissive: 0xffffff, emissiveMap: uiTex, emissiveIntensity: 0.85, roughness: 0.18, metalness: 0.1 }));
+    disp.position.set(0, 1.2, 0.052);
+    lid.add(disp);
+    var lidGlass = new T.Mesh(rbox(3.5, 2.2, 0.03, 0.06, 3),
+      new T.MeshStandardMaterial({ color: 0x0a1620, metalness: 0.4, roughness: 0.12, transparent: true, opacity: 0.35 }));
+    lidGlass.position.set(0, 1.2, 0.062);
+    lid.add(lidGlass);
+    var lidEdge = new T.Mesh(rbox(3.72, 0.02, 0.1, 0.01, 2), EM(neon, 1.2));
+    lidEdge.position.set(0, 2.39, 0.01);
+    lid.add(lidEdge);
+    lid.position.set(0, floorY + 0.34, -0.98);
+    lid.rotation.x = -0.34;
+    g.add(lid);
+
+    /* phone standing in front */
+    var phone = new T.Group();
+    var pBody = new T.Mesh(rbox(0.78, 1.55, 0.08, 0.12, 3), shell2);
+    phone.add(pBody);
+    var pTex = canvasTex(128, 256, function (x, w, h) {
+      var g2 = x.createLinearGradient(0, 0, w, h);
+      g2.addColorStop(0, '#0d1b24'); g2.addColorStop(1, '#0f3b45');
+      x.fillStyle = g2; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#00e5ff';
+      x.globalAlpha = 0.85;
+      x.beginPath(); x.arc(w / 2, h * 0.34, 34, 0, 6.29); x.fill();
+      x.globalAlpha = 1;
+      x.fillStyle = 'rgba(198,255,61,.9)';
+      x.fillRect(w * 0.2, h * 0.62, w * 0.6, 7);
+      x.fillRect(w * 0.2, h * 0.7, w * 0.4, 7);
+    });
+    var pDisp = new T.Mesh(new T.PlaneGeometry(0.68, 1.42),
+      new T.MeshStandardMaterial({ map: pTex, emissive: 0xffffff, emissiveMap: pTex, emissiveIntensity: 0.7, roughness: 0.2 }));
+    pDisp.position.z = 0.043;
+    phone.add(pDisp);
+    var pEdge = new T.Mesh(rbox(0.8, 1.57, 0.012, 0.1, 2), EM(neon, 0.9, { transparent: true, opacity: 0.55 }));
+    pEdge.position.z = -0.03;
+    phone.add(pEdge);
+    phone.position.set(-1.72, floorY + 0.88, 0.72);
+    phone.rotation.set(-0.06, 0.42, 0.06);
+    g.add(phone);
+
+    /* earbud case */
+    var buds = new T.Group();
+    var caseBody = new T.Mesh(rbox(0.62, 0.42, 0.42, 0.16, 3), M('#d5dde6', { metalness: 0.35, roughness: 0.3 }));
+    buds.add(caseBody);
+    var caseLine = new T.Mesh(rbox(0.63, 0.02, 0.43, 0.01, 2), EM(neon, 0.8, { transparent: true, opacity: 0.7 }));
+    caseLine.position.y = 0.02;
+    buds.add(caseLine);
+    buds.position.set(1.78, floorY + 0.32, 0.86);
+    buds.rotation.y = -0.5;
+    g.add(buds);
+
+    var sp = dust(120, neon, [5, 3.2, 3.4], 0.028, 0.4, 0.55);
+    tickers.push(function (t, dt) {
+      lid.rotation.x = -0.34 + Math.sin(t * 0.22) * 0.02;
+      disp.material.emissiveIntensity = 0.8 + Math.sin(t * 0.9) * 0.08;
+      phone.position.y = floorY + 0.88 + Math.sin(t * 0.6 + 1) * 0.02;
+      phone.rotation.y = 0.42 + Math.sin(t * 0.3) * 0.1;
+      buds.rotation.y = -0.5 + Math.sin(t * 0.4 + 2) * 0.12;
+      sp.tick(t, dt);
+    });
+  };
+
+  if (!S[CFG.scene]) return false;
+  S[CFG.scene]();
+  return true;
+};
+</script>
+<script>
+/* ===== WebTech 3D showcase band — shared engine ===== */
+(function () {
+  var CFG = window.__S3D__ || {};
+  var T = window.THREE;
+  if (!T) return;
+
+  function visible(el) {
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return el.offsetParent !== null && r.width > 40 && r.height > 40;
+  }
+  function pickHero() {
+    var m = document.querySelector('.mhero');
+    var d = document.querySelector('.hero');
+    if (visible(m)) return m;
+    if (visible(d)) return d;
+    return d || m;
+  }
+
+  var hero = pickHero();
+  if (!hero) return;
+
+  var style = document.createElement('style');
+  style.textContent =
+    '.s3d-band{position:relative;overflow:hidden;height:clamp(360px,54vh,580px);' +
+    'background:' + (CFG.bandBg || '#0a0a0b') + ';' +
+    'border-top:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + ';' +
+    'border-bottom:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + '}' +
+    '.s3d-band .s3d-stage{position:absolute;inset:0;pointer-events:none}' +
+    '.s3d-band .s3d-stage canvas{display:block;width:100%;height:100%}' +
+    '.s3d-band .s3d-cap{position:absolute;inset-inline-start:0;bottom:0;display:flex;align-items:center;gap:10px;' +
+    'padding:14px clamp(16px,4vw,54px);font:600 13px/1 system-ui,sans-serif;letter-spacing:.02em;' +
+    'color:' + (CFG.capColor || 'rgba(255,255,255,.62)') + ';pointer-events:none;z-index:2}' +
+    '.s3d-band .s3d-cap b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;' +
+    'border-radius:9px;font:800 12px/1 system-ui,sans-serif;color:' + (CFG.capInk || '#0a0a0b') + ';' +
+    'background:' + (CFG.capAccent || '#c8ff2e') + '}';
+  document.head.appendChild(style);
+
+  var band = document.createElement('section');
+  band.className = 's3d-band';
+  band.setAttribute('aria-label', CFG.caption || '3D showcase');
+  var stage = document.createElement('div');
+  stage.className = 's3d-stage';
+  var canvas = document.createElement('canvas');
+  stage.appendChild(canvas);
+  band.appendChild(stage);
+  var cap = document.createElement('div');
+  cap.className = 's3d-cap';
+  cap.innerHTML = '<b>3D</b><span>' + (CFG.caption || '') + '</span>';
+  band.appendChild(cap);
+  hero.insertAdjacentElement('afterend', band);
+
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var renderer;
+  try {
+    renderer = new T.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+  } catch (e) { return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  if ('outputColorSpace' in renderer && T.SRGBColorSpace) renderer.outputColorSpace = T.SRGBColorSpace;
+  else if (T.sRGBEncoding) renderer.outputEncoding = T.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = T.PCFSoftShadowMap;
+  if (T.ACESFilmicToneMapping) { renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = CFG.exposure || 1.18; }
+
+  var scene = new T.Scene();
+  var camera = new T.PerspectiveCamera(CFG.fov || 40, 1, 0.1, 140);
+  scene.add(new T.HemisphereLight(new T.Color(CFG.sky || CFG.ambient || '#ffffff'), new T.Color(CFG.ground || '#8a7a6a'), CFG.hemi == null ? 0.85 : CFG.hemi));
+  var key = new T.DirectionalLight(new T.Color(CFG.keyColor || '#ffffff'), CFG.keyI == null ? 1.9 : CFG.keyI);
+  key.position.set(4.2, 6.4, 4.6);
+  key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024);
+  key.shadow.radius = 6;
+  key.shadow.bias = -0.0009;
+  var sc = key.shadow.camera;
+  sc.left = -7; sc.right = 7; sc.top = 7; sc.bottom = -7; sc.near = 0.5; sc.far = 30;
+  sc.updateProjectionMatrix();
+  scene.add(key);
+  var rim = new T.DirectionalLight(new T.Color(CFG.rimColor || '#ffffff'), CFG.rimI == null ? 0.9 : CFG.rimI);
+  rim.position.set(-4.5, 2.4, -3.6);
+  scene.add(rim);
+  var fill = new T.DirectionalLight(new T.Color(CFG.fillColor || '#ffffff'), CFG.fillI == null ? 0.45 : CFG.fillI);
+  fill.position.set(-1.5, 1.2, 5.0);
+  scene.add(fill);
+  (CFG.points || []).forEach(function (p) {
+    var pl = new T.PointLight(new T.Color(p.c), p.i == null ? 1.2 : p.i, p.d || 16);
+    pl.position.set(p.p[0], p.p[1], p.p[2]);
+    scene.add(pl);
+  });
+
+  var group = new T.Group();
+  scene.add(group);
+
+  var floor = new T.Mesh(new T.CircleGeometry(11, 64), new T.ShadowMaterial({ opacity: CFG.shadowOp == null ? 0.18 : CFG.shadowOp }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = CFG.floorY == null ? -1.15 : CFG.floorY;
+  floor.receiveShadow = true;
+  scene.add(floor);
+
+  var state = { t: 0, px: 0, py: 0, tx: 0, ty: 0, scroll: 0, w: 1, h: 1, mobile: false };
+  var tickers = [];
+
+  function resize() {
+    var r = band.getBoundingClientRect();
+    state.w = Math.max(1, r.width);
+    state.h = Math.max(1, r.height);
+    state.mobile = state.w < 760;
+    renderer.setSize(state.w, state.h, false);
+    camera.aspect = state.w / state.h;
+    camera.fov = state.mobile ? (CFG.fovMobile || (CFG.fov || 40) + 10) : (CFG.fov || 40);
+    var cz = state.mobile ? (CFG.camZMobile || 9.6) : (CFG.camZ || 7.4);
+    var cy = state.mobile ? (CFG.camYMobile == null ? 1.0 : CFG.camYMobile) : (CFG.camY == null ? 1.2 : CFG.camY);
+    camera.position.set(0, cy, cz);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+    group.scale.setScalar(state.mobile ? (CFG.scaleMobile == null ? 0.8 : CFG.scaleMobile) : (CFG.scale == null ? 1 : CFG.scale));
+    if (CFG.pos) group.position.set(CFG.pos[0], CFG.pos[1], CFG.pos[2]);
+    if (state.mobile && CFG.posMobile) group.position.set(CFG.posMobile[0], CFG.posMobile[1], CFG.posMobile[2]);
+  }
+
+  var built = false;
+  try {
+    if (window.__S3D_BUILD__) built = window.__S3D_BUILD__(group, T, CFG, state, tickers) !== false;
+  } catch (e) { built = false; }
+  if (!built) return;
+  group.traverse(function (o) { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+
+  resize();
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) { try { new ResizeObserver(resize).observe(band); } catch (e) {} }
+
+  window.addEventListener('pointermove', function (e) {
+    var r = band.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    state.tx = (e.clientX / window.innerWidth - 0.5) * 2;
+    state.ty = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+  }, { passive: true });
+
+  var clock = new T.Clock();
+  var running = true;
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (ents) { running = ents[0].isIntersecting; }, { threshold: 0.01 }).observe(band);
+  }
+
+  var base = CFG.pos || [0, 0, 0];
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!running) return;
+    var dt = Math.min(clock.getDelta(), 0.05);
+    if (!reduced) state.t += dt;
+    state.px += (state.tx - state.px) * 0.05;
+    state.py += (state.ty - state.py) * 0.05;
+    var br = band.getBoundingClientRect();
+    state.scroll = Math.max(-1, Math.min(1, (br.top + br.height / 2 - window.innerHeight / 2) / Math.max(1, br.height)));
+    group.rotation.y = state.px * 0.3 + state.scroll * 0.25;
+    group.rotation.x = -state.py * 0.12;
+    group.position.y = (state.mobile && CFG.posMobile ? CFG.posMobile[1] : base[1]) + state.scroll * 0.25;
+    for (var i = 0; i < tickers.length; i++) { try { tickers[i](state.t, dt, state); } catch (e) {} }
+    renderer.render(scene, camera);
+  }
+  frame();
+})();
+
+</script>
+</body>
+</html>
